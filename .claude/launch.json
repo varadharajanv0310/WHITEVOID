@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "whitevoid",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["dev-server.js", "4173"],
+      "port": 4173
+    }
+  ]
+}

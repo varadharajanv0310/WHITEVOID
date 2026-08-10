@@ -1,0 +1,1874 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WHITEVOID — Web Development &amp; Local SEO for Dubai Real Estate &amp; Interior Studios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,200..700;1,9..40,200..500&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+<script src="./whitevoid-details.js"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #000000; color: #ffffff; font-family: 'DM Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 300; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  a { color: #ffffff; text-decoration: none; }
+  a:hover { color: #c4b5fd; }
+  h1, h2, h3, h4, p, ul, li, figure, blockquote { margin: 0; padding: 0; }
+  ul { list-style: none; }
+  button, input, textarea, select { font: inherit; color: inherit; }
+  input, textarea { background: transparent; border: 0; outline: 0; }
+  ::placeholder { color: rgba(255,255,255,0.28); }
+  ::selection { background: #8b5cf6; color: #ffffff; }
+  @keyframes wv-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes wv-pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+  @keyframes wv-orbit { from { transform: translate(-50%,-50%) rotate(0turn); } to { transform: translate(-50%,-50%) rotate(1turn); } }
+  @keyframes wv-sheet { from { opacity: 0; transform: translateY(26px) scale(0.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
+  @keyframes wv-fade { from { opacity: 0; } to { opacity: 1; } }
+  body::-webkit-scrollbar { width: 10px; }
+  body::-webkit-scrollbar-track { background: #000000; }
+  body::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.16); border-radius: 999px; }
+  body::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.28); }
+</style>
+</helmet>
+
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;pointer-events:none">
+  <defs>
+    <filter id="glass-effect" x="-50%" y="-50%" width="200%" height="200%">
+      <feTurbulence baseFrequency="0.005" numOctaves="1" result="noise"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="0.3"></feDisplacementMap>
+      <feColorMatrix type="matrix" values="1 0 0 0 0.02  0 1 0 0 0.02  0 0 1 0 0.05  0 0 0 0.9 0" result="tint"></feColorMatrix>
+    </filter>
+    <filter id="container-glass" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.05 0.05" numOctaves="1" seed="1" result="turbulence"></feTurbulence>
+      <feGaussianBlur in="turbulence" stdDeviation="2" result="blurredNoise"></feGaussianBlur>
+      <feDisplacementMap in="SourceGraphic" in2="blurredNoise" scale="70" xChannelSelector="R" yChannelSelector="B" result="displaced"></feDisplacementMap>
+      <feGaussianBlur in="displaced" stdDeviation="4" result="finalBlur"></feGaussianBlur>
+      <feComposite in="finalBlur" in2="finalBlur" operator="over"></feComposite>
+    </filter>
+  </defs>
+</svg>
+
+<div aria-hidden="true" style="position:fixed;inset:0;z-index:0;pointer-events:none">
+  <x-import component-from-global-scope="mesh-gradient" from="./mesh-gradient.js" colors="{{ shaderColors }}" bg="#000000" speed="{{ speed }}" hint-size="100%,100%" style="position:absolute;inset:0"></x-import>
+  <div style="position:absolute;inset:0;background:radial-gradient(100% 78% at 50% 42%,rgba(0,0,0,0.06) 0%,rgba(0,0,0,0.52) 60%,rgba(0,0,0,0.88) 100%)"></div>
+  <div data-haze="true" style="position:absolute;inset:0;opacity:0;transition:opacity .6s ease;will-change:background"></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.5) 0%,transparent 22%,transparent 78%,rgba(0,0,0,0.7) 100%)"></div>
+</div>
+<div data-scroll-veil="" aria-hidden="true" style="position:fixed;inset:0;z-index:1;background:#000000;opacity:0;pointer-events:none;will-change:opacity"></div>
+
+<header style="position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px clamp(16px,4vw,44px);background:rgba(0,0,0,0.38);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,0.07)">
+  <a href="#top" onClick="{{ nav.home }}" style="display:flex;align-items:center;gap:11px;flex-shrink:0">
+    <span style="display:block;width:22px;height:22px;border-radius:50%;border:6px solid #ffffff;box-shadow:0 0 22px rgba(139,92,246,0.7)"></span>
+    <span style="font-size:13px;letter-spacing:0.3em;font-weight:500;text-transform:uppercase">Whitevoid</span>
+  </a>
+
+  <sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
+    <nav style="display:flex;align-items:center;gap:2px">
+      <a href="#top" onClick="{{ nav.home }}" style="position:relative;display:inline-flex;align-items:center;padding:9px 16px;border-radius:999px;font-size:11px;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.72);background:transparent;transition:color .3s ease,background .3s ease,box-shadow .3s ease,transform .3s ease" style-hover="color:#ffffff;background:rgba(255,255,255,0.08);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),0 0 12px rgba(0,0,0,0.15);transform:scale(1.05)">Home</a>
+      <a href="#services" onClick="{{ nav.services }}" style="position:relative;display:inline-flex;align-items:center;padding:9px 16px;border-radius:999px;font-size:11px;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.72);background:transparent;transition:color .3s ease,background .3s ease,box-shadow .3s ease,transform .3s ease" style-hover="color:#ffffff;background:rgba(255,255,255,0.08);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),0 0 12px rgba(0,0,0,0.15);transform:scale(1.05)">Services</a>
+      <a href="#testimonials" onClick="{{ nav.testimonials }}" style="position:relative;display:inline-flex;align-items:center;padding:9px 16px;border-radius:999px;font-size:11px;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.72);background:transparent;transition:color .3s ease,background .3s ease,box-shadow .3s ease,transform .3s ease" style-hover="color:#ffffff;background:rgba(255,255,255,0.08);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),0 0 12px rgba(0,0,0,0.15);transform:scale(1.05)">Testimonials</a>
+      <a href="#pricing" onClick="{{ nav.pricing }}" style="position:relative;display:inline-flex;align-items:center;padding:9px 16px;border-radius:999px;font-size:11px;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.72);background:transparent;transition:color .3s ease,background .3s ease,box-shadow .3s ease,transform .3s ease" style-hover="color:#ffffff;background:rgba(255,255,255,0.08);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),0 0 12px rgba(0,0,0,0.15);transform:scale(1.05)">Pricing</a>
+      <a href="#contact" onClick="{{ nav.contact }}" style="position:relative;display:inline-flex;align-items:center;padding:9px 16px;border-radius:999px;font-size:11px;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.72);background:transparent;transition:color .3s ease,background .3s ease,box-shadow .3s ease,transform .3s ease" style-hover="color:#ffffff;background:rgba(255,255,255,0.08);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),0 0 12px rgba(0,0,0,0.15);transform:scale(1.05)">Contact</a>
+    </nav>
+
+    <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;gap:9px;height:38px;padding:0 22px;border-radius:999px;background:rgba(255,255,255,0.08);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);box-shadow:0 0 8px rgba(0,0,0,0.03),0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),inset 0 0 2px 2px rgba(255,255,255,0.06),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.14);color:#ffffff">Book a free call
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"></path></svg>
+    </a>
+  </sc-if>
+
+  <sc-if value="{{ narrow }}" hint-placeholder-val="{{ false }}">
+    <button type="button" onClick="{{ openMenu }}" style="display:inline-flex;align-items:center;gap:9px;height:38px;padding:0 18px;border-radius:999px;background:rgba(255,255,255,0.06);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);border:0;box-shadow:inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),inset 0 0 2px 2px rgba(255,255,255,0.06);font-size:11px;letter-spacing:0.18em;text-transform:uppercase;cursor:pointer">
+      <span style="display:grid;gap:3px">
+        <span style="display:block;width:14px;height:1px;background:#ffffff"></span>
+        <span style="display:block;width:14px;height:1px;background:#ffffff"></span>
+      </span>
+      Menu
+    </button>
+  </sc-if>
+</header>
+
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+  <div style="position:fixed;inset:0;z-index:90;background:rgba(0,0,0,0.82);backdrop-filter:blur(26px);-webkit-backdrop-filter:blur(26px);display:flex;flex-direction:column;padding:clamp(16px,4vw,44px);animation:wv-rise .28s ease-out">
+    <div style="display:flex;align-items:center;justify-content:space-between">
+      <span style="font-size:13px;letter-spacing:0.3em;font-weight:500;text-transform:uppercase">Whitevoid</span>
+      <button type="button" onClick="{{ closeMenu }}" style="height:38px;padding:0 20px;border-radius:999px;background:rgba(255,255,255,0.06);border:0;box-shadow:inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12);font-size:11px;letter-spacing:0.18em;text-transform:uppercase;cursor:pointer">Close</button>
+    </div>
+    <nav style="margin-top:auto;margin-bottom:auto;display:grid;gap:6px">
+      <a href="#top" onClick="{{ nav.home }}" style="font-size:clamp(38px,12vw,64px);line-height:1.05;letter-spacing:-0.03em;font-weight:300">Home</a>
+      <a href="#services" onClick="{{ nav.services }}" style="font-size:clamp(38px,12vw,64px);line-height:1.05;letter-spacing:-0.03em;font-weight:300">Services</a>
+      <a href="#testimonials" onClick="{{ nav.testimonials }}" style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(38px,12vw,64px);line-height:1.05;letter-spacing:-0.02em;font-weight:400">Testimonials</a>
+      <a href="#pricing" onClick="{{ nav.pricing }}" style="font-size:clamp(38px,12vw,64px);line-height:1.05;letter-spacing:-0.03em;font-weight:300">Pricing</a>
+      <a href="#contact" onClick="{{ nav.contact }}" style="font-size:clamp(38px,12vw,64px);line-height:1.05;letter-spacing:-0.03em;font-weight:300">Contact</a>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.12)">
+        <a href="#webdesign" onClick="{{ nav.webdesign }}" style="display:inline-flex;align-items:center;height:38px;padding:0 18px;border-radius:999px;background:rgba(255,255,255,0.06);font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.8)">Web design in Dubai</a>
+        <a href="#localseo" onClick="{{ nav.localseo }}" style="display:inline-flex;align-items:center;height:38px;padding:0 18px;border-radius:999px;background:rgba(255,255,255,0.06);font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.8)">Local SEO in Dubai</a>
+      </div>
+    </nav>
+    <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;height:56px;border-radius:999px;background:rgba(255,255,255,0.1);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);box-shadow:0 0 8px rgba(0,0,0,0.03),0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),inset 0 0 2px 2px rgba(255,255,255,0.06),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:12px;font-weight:500;letter-spacing:0.16em;text-transform:uppercase">Book a free call</a>
+  </div>
+</sc-if>
+
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+<main id="top" style="position:relative;z-index:2">
+  <section style="position:relative;min-height:clamp(640px,96vh,1040px);display:flex;align-items:center;justify-content:center;overflow:hidden">
+    <div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(58% 46% at 50% 52%,rgba(0,0,0,0.42) 0%,rgba(0,0,0,0.12) 58%,transparent 100%)"></div>
+
+    <div style="position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;max-width:1000px;padding:clamp(110px,13vh,150px) clamp(20px,5vw,72px) clamp(56px,8vh,96px);animation:wv-rise .7s ease-out both">
+      <div style="position:relative;display:inline-flex;align-items:center;gap:9px;padding:7px 16px;margin-bottom:clamp(24px,3.4vh,34px);border-radius:999px;background:rgba(255,255,255,0.07);backdrop-filter:blur(6px);filter:url(#glass-effect)">
+        <span style="position:absolute;top:0;left:12px;right:12px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.35),transparent)"></span>
+        <span style="display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6;animation:wv-pulse 2.6s ease-in-out infinite"></span>
+        <span style="position:relative;z-index:2;font-size:11px;font-weight:300;letter-spacing:0.1em;color:rgba(255,255,255,0.9)">Web Development &amp; Local SEO for Dubai Real Estate &amp; Interior Studios</span>
+      </div>
+
+      <h1 style="font-size:clamp(38px,6.4vw,82px);line-height:1.0;letter-spacing:-0.035em;font-weight:300;text-wrap:balance;margin-bottom:clamp(18px,2.6vh,26px)">Your All-in-One Partner for
+        <span style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-0.02em">Digital Success</span>
+      </h1>
+
+      <p style="max-width:560px;font-size:clamp(14px,1.15vw,16px);line-height:1.75;font-weight:300;color:rgba(255,255,255,0.7);text-wrap:pretty;margin-bottom:clamp(28px,4vh,40px)">Your competitors in Dubai have the site and the rankings. We build you both — and we don't get paid if it doesn't work.</p>
+
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px">
+        <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 40px;border-radius:999px;background:rgba(255,255,255,0.1);backdrop-filter:blur(6px) saturate(1.6);-webkit-backdrop-filter:blur(6px) saturate(1.6);box-shadow:0 0 8px rgba(0,0,0,0.03),0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),inset 0 0 2px 2px rgba(255,255,255,0.06),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:12px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.16);color:#ffffff">Book a free call</a>
+        <a href="#services" onClick="{{ nav.services }}" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 40px;border-radius:999px;background:rgba(255,255,255,0.03);backdrop-filter:blur(6px) saturate(1.4);-webkit-backdrop-filter:blur(6px) saturate(1.4);box-shadow:0 0 8px rgba(0,0,0,0.03),0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.7),inset 1px 1px 1px -0.5px rgba(255,255,255,0.45),inset -1px -1px 1px -0.5px rgba(255,255,255,0.45),inset 0 0 6px 6px rgba(255,255,255,0.08),inset 0 0 2px 2px rgba(255,255,255,0.04),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:12px;font-weight:400;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.09);color:#ffffff">What's included</a>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px;margin-top:clamp(34px,5vh,52px)">
+        <p style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(17px,1.7vw,21px);line-height:1.3;color:rgba(255,255,255,0.9)">We work for free if you don't see results.</p>
+        <span style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.4)">Performance guarantee</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" style="position:relative;padding:clamp(76px,9vw,148px) clamp(20px,5vw,72px);border-top:1px solid rgba(255,255,255,0.07);scroll-margin-top:80px">
+    <div style="max-width:1240px;margin:0 auto">
+      <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:clamp(36px,4vw,64px)">
+        <div style="max-width:720px">
+          <div style="display:inline-flex;align-items:center;gap:10px;font-size:11px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(255,255,255,0.45)">
+            <span style="display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6"></span>Services
+          </div>
+          <h2 style="margin-top:18px;font-size:clamp(30px,4.6vw,62px);line-height:1.0;letter-spacing:-0.035em;font-weight:300;text-wrap:balance">Built and ranked by
+            <span style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400">one team</span>
+          </h2>
+        </div>
+        <p style="max-width:300px;font-size:13px;line-height:1.75;font-weight:300;color:rgba(255,255,255,0.55);text-wrap:pretty">We build the site and we win the search. Seven systems, one team, one retainer — pointed at the same outcome: qualified Dubai buyers finding you first, then booking. Open any one to see how it runs.</p>
+      </div>
+
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:16px">
+        <article data-glowhost="true" data-svc="true" style="position:relative;padding:clamp(24px,2.4vw,38px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:background .3s ease" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:22px;right:22px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <span style="display:block;font-size:11px;letter-spacing:0.2em;color:#8b5cf6;margin-bottom:56px">01</span>
+          <h3 style="font-size:clamp(21px,2vw,28px);line-height:1.15;letter-spacing:-0.02em;font-weight:400;margin-bottom:12px">Website Design &amp; Build</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6);text-wrap:pretty">A fast, credible site designed for Dubai buyers — built to convert the traffic your rankings earn, not just to look good in a pitch deck.</p>
+        </article>
+
+        <article data-glowhost="true" data-svc="true" style="position:relative;padding:clamp(24px,2.4vw,38px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:background .3s ease" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:22px;right:22px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <span style="display:block;font-size:11px;letter-spacing:0.2em;color:#8b5cf6;margin-bottom:56px">02</span>
+          <h3 style="font-size:clamp(21px,2vw,28px);line-height:1.15;letter-spacing:-0.02em;font-weight:400;margin-bottom:12px">Speed &amp; Conversion</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6);text-wrap:pretty">Core Web Vitals, mobile-first layouts and enquiry flows tuned so visitors book a viewing instead of bouncing back to Google.</p>
+        </article>
+        <article data-glowhost="true" data-svc="true" style="position:relative;padding:clamp(24px,2.4vw,38px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:background .3s ease" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <span style="display:block;font-size:11px;letter-spacing:0.2em;color:#8b5cf6;margin-bottom:56px">03</span>
+          <h3 style="font-size:clamp(21px,2vw,28px);line-height:1.15;letter-spacing:-0.02em;font-weight:400;margin-bottom:12px">Google Maps Domination</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6);text-wrap:pretty">We optimize your Google Business Profile so you appear in the top 3 of local Dubai searches — where 80% of clicks happen.</p>
+        </article>
+
+        <article data-glowhost="true" data-svc="true" style="position:relative;padding:clamp(24px,2.4vw,38px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:background .3s ease" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <span style="display:block;font-size:11px;letter-spacing:0.2em;color:#8b5cf6;margin-bottom:56px">04</span>
+          <h3 style="font-size:clamp(21px,2vw,28px);line-height:1.15;letter-spacing:-0.02em;font-weight:400;margin-bottom:12px">Website SEO</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6);text-wrap:pretty">On-page, technical, and off-page SEO built around what your buyers actually search, not just generic keywords.</p>
+        </article>
+
+        <article data-glowhost="true" data-svc="true" style="position:relative;padding:clamp(24px,2.4vw,38px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:background .3s ease" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <span style="display:block;font-size:11px;letter-spacing:0.2em;color:#8b5cf6;margin-bottom:56px">05</span>
+          <h3 style="font-size:clamp(21px,2vw,28px);line-height:1.15;letter-spacing:-0.02em;font-weight:400;margin-bottom:12px">Review Growth System</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6);text-wrap:pretty">We set up automated review requests so your happy clients leave Google reviews that builds trust.</p>
+        </article>
+
+        <article data-glowhost="true" data-svc="true" style="position:relative;padding:clamp(24px,2.4vw,38px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:background .3s ease" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <span style="display:block;font-size:11px;letter-spacing:0.2em;color:#8b5cf6;margin-bottom:56px">06</span>
+          <h3 style="font-size:clamp(21px,2vw,28px);line-height:1.15;letter-spacing:-0.02em;font-weight:400;margin-bottom:12px">AI &amp; Voice Search Visibility</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6);text-wrap:pretty">As more Dubai buyers use AI tools and voice search, we make sure your business shows up there too — not just on Google.</p>
+        </article>
+
+        <article data-glowhost="true" data-svc="true" style="position:relative;grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px;padding:clamp(24px,2.4vw,38px);border-radius:26px;background:linear-gradient(115deg,rgba(139,92,246,0.16),rgba(30,27,75,0.32) 60%,rgba(255,255,255,0.03));border:1px solid rgba(255,255,255,0.11);overflow:hidden">
+          <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.3),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.46turn,rgba(196,181,253,0.5) 0.63turn,#e9e3ff 0.78turn,#ffffff 0.84turn,#e9e3ff 0.9turn,rgba(196,181,253,0.5) 0.97turn,transparent 1turn);animation:wv-orbit 3.6s linear infinite;animation-play-state:paused"></span></span>
+          <div style="max-width:620px">
+            <span style="display:block;font-size:11px;letter-spacing:0.2em;color:#c4b5fd;margin-bottom:18px">07</span>
+            <h3 style="font-size:clamp(21px,2vw,28px);line-height:1.15;letter-spacing:-0.02em;font-weight:400;margin-bottom:12px">Monthly Growth Reports</h3>
+            <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.68);text-wrap:pretty">A clear monthly report on your site's performance, rankings, traffic and leads, so you always know exactly what your money is doing.</p>
+          </div>
+          <a href="#pricing" onClick="{{ nav.pricing }}" style="position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:50px;padding:0 30px;border-radius:999px;background:rgba(255,255,255,0.06);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);box-shadow:0 0 8px rgba(0,0,0,0.03),0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),inset 0 0 2px 2px rgba(255,255,255,0.06),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.12);color:#ffffff">See the packages
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"></path></svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section style="position:relative;padding:clamp(60px,7vw,110px) clamp(20px,5vw,72px);border-top:1px solid rgba(255,255,255,0.07);overflow:hidden">
+    <p style="max-width:1240px;margin:0 auto;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(26px,4.4vw,58px);line-height:1.08;letter-spacing:-0.02em;text-wrap:balance">We're so confident in our results, we work for free if you don't see them.</p>
+  </section>
+
+  <section id="testimonials" style="position:relative;padding:clamp(76px,9vw,148px) clamp(20px,5vw,72px);border-top:1px solid rgba(255,255,255,0.07);scroll-margin-top:80px">
+    <div style="max-width:1240px;margin:0 auto">
+      <div style="margin-bottom:clamp(36px,4vw,64px)">
+        <div style="display:inline-flex;align-items:center;gap:10px;font-size:11px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(255,255,255,0.45)">
+          <span style="display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6"></span>What clients say
+        </div>
+        <h2 style="margin-top:18px;font-size:clamp(30px,4.6vw,62px);line-height:1.0;letter-spacing:-0.035em;font-weight:300">Testimonials</h2>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:16px">
+        <figure data-glowhost="true" style="position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:230px;padding:clamp(24px,2.4vw,38px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:all .3s" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <blockquote style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(22px,2.4vw,32px);line-height:1.22;letter-spacing:-0.01em;text-wrap:pretty">"Great Work! Worth The Money"</blockquote>
+          <figcaption style="font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.5)">John Williams</figcaption>
+        </figure>
+
+        <figure data-glowhost="true" style="position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:230px;padding:clamp(24px,2.4vw,38px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:all .3s" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <blockquote style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(22px,2.4vw,32px);line-height:1.22;letter-spacing:-0.01em;text-wrap:pretty">"The Website Was Amazing. I Now Get Clients Faster Than Before"</blockquote>
+          <figcaption style="font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.5)">Sunil Yadav</figcaption>
+        </figure>
+
+        <figure data-glowhost="true" style="position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:230px;padding:clamp(24px,2.4vw,38px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:all .3s" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <blockquote style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(22px,2.4vw,32px);line-height:1.22;letter-spacing:-0.01em;text-wrap:pretty">"Exceeded my expectations as always — 5 stars"</blockquote>
+          <figcaption style="font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.5)">Sarah</figcaption>
+        </figure>
+
+        <figure data-glowhost="true" style="position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:230px;padding:clamp(24px,2.4vw,38px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:all .3s" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <blockquote style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(22px,2.4vw,32px);line-height:1.22;letter-spacing:-0.01em;text-wrap:pretty">"Skilled and Professional. Would recommend."</blockquote>
+          <figcaption style="font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.5)">Demonata</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" data-pricing="true" style="position:relative;padding:clamp(76px,9vw,148px) clamp(20px,5vw,72px);border-top:1px solid rgba(255,255,255,0.07);overflow:hidden;scroll-margin-top:80px">
+    <div aria-hidden="true" style="position:absolute;left:50%;top:0;width:min(1200px,130%);height:60%;transform:translateX(-50%);background:radial-gradient(60% 60% at 50% 30%,rgba(139,92,246,0.14),transparent 72%);pointer-events:none"></div>
+
+    <div style="position:relative;max-width:1240px;margin:0 auto">
+      <div style="text-align:center;margin-bottom:clamp(28px,3.4vw,44px)">
+        <div style="display:inline-flex;align-items:center;gap:10px;font-size:11px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(255,255,255,0.45)">
+          <span style="display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6"></span>Pricing
+        </div>
+        <h2 style="margin-top:18px;font-size:clamp(30px,4.6vw,62px);line-height:1.0;letter-spacing:-0.035em;font-weight:300;text-wrap:balance">Plans that work best for
+          <span style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400">your studio</span>
+        </h2>
+        <p style="max-width:520px;margin:16px auto 0;font-size:13px;line-height:1.75;font-weight:300;color:rgba(255,255,255,0.55);text-wrap:pretty">Build it, rank it, or both. Pick the track you need — every plan is backed by the same results guarantee.</p>
+      </div>
+
+      <div data-tab-wrap="pricing" style="position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:2px;width:fit-content;margin:0 auto clamp(32px,4vw,52px);padding:5px;border-radius:999px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.11);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)">
+        <span data-tab-indicator="true" aria-hidden="true" style="position:absolute;left:0;top:5px;width:0;height:40px;border-radius:999px;background:rgba(255,255,255,0.12);box-shadow:inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),0 0 12px rgba(0,0,0,0.2);transition:transform .5s cubic-bezier(.34,1.4,.64,1),width .5s cubic-bezier(.34,1.4,.64,1),top .3s ease,height .3s ease;pointer-events:none"></span>
+        <button type="button" data-tab-btn="web" onClick="{{ setWeb }}" style="position:relative;z-index:2;height:40px;padding:0 clamp(16px,2.2vw,26px);border:0;border-radius:999px;background:transparent;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.55);cursor:pointer;transition:color .3s ease">Web Dev</button>
+        <button type="button" data-tab-btn="seo" onClick="{{ setSeo }}" style="position:relative;z-index:2;height:40px;padding:0 clamp(16px,2.2vw,26px);border:0;border-radius:999px;background:transparent;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.55);cursor:pointer;transition:color .3s ease">SEO</button>
+        <button type="button" data-tab-btn="both" onClick="{{ setBoth }}" style="position:relative;z-index:2;height:40px;padding:0 clamp(16px,2.2vw,26px);border:0;border-radius:999px;background:transparent;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.55);cursor:pointer;transition:color .3s ease">Both Combined</button>
+      </div>
+
+      <sc-if value="{{ webTab }}" hint-placeholder-val="{{ true }}">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;align-items:start">
+          <article data-plan="true" data-glowhost="true" style="position:relative;display:flex;flex-direction:column;padding:clamp(24px,2.3vw,34px);border-radius:26px;background:rgba(18,16,26,0.66);border:1px solid rgba(255,255,255,0.09);overflow:hidden">
+            <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+            <h3 style="font-size:clamp(22px,2.1vw,28px);line-height:1.1;letter-spacing:-0.025em;font-weight:400;margin-bottom:16px">Landing Page</h3>
+            <div style="display:flex;align-items:baseline;gap:7px;margin-bottom:14px">
+              <span style="font-size:20px;font-weight:300;color:rgba(255,255,255,0.65)">$</span>
+              <span data-price="1200" style="font-size:clamp(34px,3.4vw,46px);line-height:1;letter-spacing:-0.035em;font-weight:300;font-variant-numeric:tabular-nums">1,200</span>
+              <span style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.45)">one-time</span>
+            </div>
+            <p style="font-size:13px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.58);text-wrap:pretty;margin-bottom:24px">One page that turns Dubai search traffic into booked viewings.</p>
+            <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:50px;border-radius:999px;background:rgba(255,255,255,0.05);backdrop-filter:blur(6px) saturate(1.4);-webkit-backdrop-filter:blur(6px) saturate(1.4);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.8),inset 1px 1px 1px -0.5px rgba(255,255,255,0.5),inset -1px -1px 1px -0.5px rgba(255,255,255,0.5),inset 0 0 6px 6px rgba(255,255,255,0.1),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.04);background:rgba(255,255,255,0.11);color:#ffffff">Book a free call</a>
+            <div style="display:grid;gap:12px;margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,0.1)">
+              <h4 style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.42)">Includes</h4>
+              <ul style="display:grid;gap:11px">
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Single-page conversion build</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Mobile-first responsive layout</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>On-page SEO basics + copy structure</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Enquiry form + WhatsApp handoff</li>
+              </ul>
+            </div>
+          </article>
+
+          <article data-plan="true" data-glowhost="true" style="position:relative;display:flex;flex-direction:column;padding:clamp(24px,2.3vw,34px);border-radius:26px;background:linear-gradient(160deg,rgba(139,92,246,0.2),rgba(30,27,75,0.5) 55%,rgba(14,12,22,0.72));border:1px solid rgba(196,181,253,0.34);box-shadow:0 24px 90px rgba(139,92,246,0.22);overflow:hidden">
+            <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(196,181,253,0.7),transparent)"></span>
+            <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.46turn,rgba(196,181,253,0.5) 0.63turn,#e9e3ff 0.78turn,#ffffff 0.84turn,#e9e3ff 0.9turn,rgba(196,181,253,0.5) 0.97turn,transparent 1turn);animation:wv-orbit 3s linear infinite;animation-play-state:paused"></span></span>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px">
+              <h3 style="font-size:clamp(22px,2.1vw,28px);line-height:1.1;letter-spacing:-0.025em;font-weight:400">Business Site</h3>
+              <span style="flex-shrink:0;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,0.14);font-size:9px;letter-spacing:0.18em;text-transform:uppercase;color:#ffffff">Most chosen</span>
+            </div>
+            <div style="display:flex;align-items:baseline;gap:7px;margin-bottom:14px">
+              <span style="font-size:20px;font-weight:300;color:rgba(255,255,255,0.7)">$</span>
+              <span data-price="2900" style="font-size:clamp(34px,3.4vw,46px);line-height:1;letter-spacing:-0.035em;font-weight:300;font-variant-numeric:tabular-nums">2,900</span>
+              <span style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.5)">one-time</span>
+            </div>
+            <p style="font-size:13px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.68);text-wrap:pretty;margin-bottom:24px">A full studio site with the technical foundation SEO actually needs.</p>
+            <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:50px;border-radius:999px;background:rgba(255,255,255,0.14);backdrop-filter:blur(6px) saturate(1.6);-webkit-backdrop-filter:blur(6px) saturate(1.6);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.12),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.9),inset 1px 1px 1px -0.5px rgba(255,255,255,0.65),inset -1px -1px 1px -0.5px rgba(255,255,255,0.65),inset 0 0 6px 6px rgba(255,255,255,0.14),0 0 14px rgba(0,0,0,0.18);color:#ffffff;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.04);background:rgba(255,255,255,0.22);color:#ffffff">Book a free call</a>
+            <div style="display:grid;gap:12px;margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,0.16)">
+              <h4 style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.55)">Everything in Landing Page, plus</h4>
+              <ul style="display:grid;gap:11px">
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.82)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:#c4b5fd"></span>Up to 6 pages + custom design system</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.82)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:#c4b5fd"></span>Listing &amp; portfolio layouts</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.82)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:#c4b5fd"></span>Technical SEO + Core Web Vitals pass</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.82)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:#c4b5fd"></span>CMS so your team can edit it</li>
+              </ul>
+            </div>
+          </article>
+
+          <article data-plan="true" data-glowhost="true" style="position:relative;display:flex;flex-direction:column;padding:clamp(24px,2.3vw,34px);border-radius:26px;background:rgba(18,16,26,0.66);border:1px solid rgba(255,255,255,0.09);overflow:hidden">
+            <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+            <h3 style="font-size:clamp(22px,2.1vw,28px);line-height:1.1;letter-spacing:-0.025em;font-weight:400;margin-bottom:16px">Custom Build</h3>
+            <div style="display:flex;align-items:baseline;gap:7px;margin-bottom:14px">
+              <span style="font-size:20px;font-weight:300;color:rgba(255,255,255,0.65)">$</span>
+              <span data-price="5500" style="font-size:clamp(34px,3.4vw,46px);line-height:1;letter-spacing:-0.035em;font-weight:300;font-variant-numeric:tabular-nums">5,500</span>
+              <span style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.45)">one-time</span>
+            </div>
+            <p style="font-size:13px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.58);text-wrap:pretty;margin-bottom:24px">For agencies running real inventory, multiple languages and a sales team.</p>
+            <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:50px;border-radius:999px;background:rgba(255,255,255,0.05);backdrop-filter:blur(6px) saturate(1.4);-webkit-backdrop-filter:blur(6px) saturate(1.4);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.8),inset 1px 1px 1px -0.5px rgba(255,255,255,0.5),inset -1px -1px 1px -0.5px rgba(255,255,255,0.5),inset 0 0 6px 6px rgba(255,255,255,0.1),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.04);background:rgba(255,255,255,0.11);color:#ffffff">Book a free call</a>
+            <div style="display:grid;gap:12px;margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,0.1)">
+              <h4 style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.42)">Everything in Business Site, plus</h4>
+              <ul style="display:grid;gap:11px">
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Unlimited pages + reusable templates</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Property / project search + filters</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>CRM integration + lead routing</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Bilingual EN / AR + analytics setup</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ seoTab }}" hint-placeholder-val="{{ false }}">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;align-items:start">
+          <article data-plan="true" data-glowhost="true" style="position:relative;display:flex;flex-direction:column;padding:clamp(24px,2.3vw,34px);border-radius:26px;background:rgba(18,16,26,0.66);border:1px solid rgba(255,255,255,0.09);overflow:hidden">
+            <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+            <h3 style="font-size:clamp(22px,2.1vw,28px);line-height:1.1;letter-spacing:-0.025em;font-weight:400;margin-bottom:16px">Local Starter</h3>
+            <div style="display:flex;align-items:baseline;gap:7px;margin-bottom:14px">
+              <span style="font-size:20px;font-weight:300;color:rgba(255,255,255,0.65)">$</span>
+              <span data-price="690" style="font-size:clamp(34px,3.4vw,46px);line-height:1;letter-spacing:-0.035em;font-weight:300;font-variant-numeric:tabular-nums">690</span>
+              <span style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.45)">per month</span>
+            </div>
+            <p style="font-size:13px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.58);text-wrap:pretty;margin-bottom:24px">Get on the map in your own neighbourhood first.</p>
+            <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:50px;border-radius:999px;background:rgba(255,255,255,0.05);backdrop-filter:blur(6px) saturate(1.4);-webkit-backdrop-filter:blur(6px) saturate(1.4);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.8),inset 1px 1px 1px -0.5px rgba(255,255,255,0.5),inset -1px -1px 1px -0.5px rgba(255,255,255,0.5),inset 0 0 6px 6px rgba(255,255,255,0.1),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.04);background:rgba(255,255,255,0.11);color:#ffffff">Book a free call</a>
+            <div style="display:grid;gap:12px;margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,0.1)">
+              <h4 style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.42)">Includes</h4>
+              <ul style="display:grid;gap:11px">
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Google Business Profile optimization</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>10 Dubai keywords targeted</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Automated review requests</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Monthly growth report</li>
+              </ul>
+            </div>
+          </article>
+
+          <article data-plan="true" data-glowhost="true" style="position:relative;display:flex;flex-direction:column;padding:clamp(24px,2.3vw,34px);border-radius:26px;background:linear-gradient(160deg,rgba(139,92,246,0.2),rgba(30,27,75,0.5) 55%,rgba(14,12,22,0.72));border:1px solid rgba(196,181,253,0.34);box-shadow:0 24px 90px rgba(139,92,246,0.22);overflow:hidden">
+            <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(196,181,253,0.7),transparent)"></span>
+            <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.46turn,rgba(196,181,253,0.5) 0.63turn,#e9e3ff 0.78turn,#ffffff 0.84turn,#e9e3ff 0.9turn,rgba(196,181,253,0.5) 0.97turn,transparent 1turn);animation:wv-orbit 3s linear infinite;animation-play-state:paused"></span></span>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px">
+              <h3 style="font-size:clamp(22px,2.1vw,28px);line-height:1.1;letter-spacing:-0.025em;font-weight:400">Growth</h3>
+              <span style="flex-shrink:0;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,0.14);font-size:9px;letter-spacing:0.18em;text-transform:uppercase;color:#ffffff">Most chosen</span>
+            </div>
+            <div style="display:flex;align-items:baseline;gap:7px;margin-bottom:14px">
+              <span style="font-size:20px;font-weight:300;color:rgba(255,255,255,0.7)">$</span>
+              <span data-price="1290" style="font-size:clamp(34px,3.4vw,46px);line-height:1;letter-spacing:-0.035em;font-weight:300;font-variant-numeric:tabular-nums">1,290</span>
+              <span style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.5)">per month</span>
+            </div>
+            <p style="font-size:13px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.68);text-wrap:pretty;margin-bottom:24px">The full five-system retainer — the package most studios start on.</p>
+            <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:50px;border-radius:999px;background:rgba(255,255,255,0.14);backdrop-filter:blur(6px) saturate(1.6);-webkit-backdrop-filter:blur(6px) saturate(1.6);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.12),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.9),inset 1px 1px 1px -0.5px rgba(255,255,255,0.65),inset -1px -1px 1px -0.5px rgba(255,255,255,0.65),inset 0 0 6px 6px rgba(255,255,255,0.14),0 0 14px rgba(0,0,0,0.18);color:#ffffff;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.04);background:rgba(255,255,255,0.22);color:#ffffff">Book a free call</a>
+            <div style="display:grid;gap:12px;margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,0.16)">
+              <h4 style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.55)">Everything in Local Starter, plus</h4>
+              <ul style="display:grid;gap:11px">
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.82)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:#c4b5fd"></span>30 keywords + competitor tracking</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.82)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:#c4b5fd"></span>Technical + off-page SEO</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.82)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:#c4b5fd"></span>2 new content pages a month</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.82)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:#c4b5fd"></span>AI &amp; voice search visibility</li>
+              </ul>
+            </div>
+          </article>
+
+          <article data-plan="true" data-glowhost="true" style="position:relative;display:flex;flex-direction:column;padding:clamp(24px,2.3vw,34px);border-radius:26px;background:rgba(18,16,26,0.66);border:1px solid rgba(255,255,255,0.09);overflow:hidden">
+            <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+            <h3 style="font-size:clamp(22px,2.1vw,28px);line-height:1.1;letter-spacing:-0.025em;font-weight:400;margin-bottom:16px">Domination</h3>
+            <div style="display:flex;align-items:baseline;gap:7px;margin-bottom:14px">
+              <span style="font-size:20px;font-weight:300;color:rgba(255,255,255,0.65)">$</span>
+              <span data-price="2400" style="font-size:clamp(34px,3.4vw,46px);line-height:1;letter-spacing:-0.035em;font-weight:300;font-variant-numeric:tabular-nums">2,400</span>
+              <span style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.45)">per month</span>
+            </div>
+            <p style="font-size:13px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.58);text-wrap:pretty;margin-bottom:24px">Own the map across every district you sell in.</p>
+            <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:50px;border-radius:999px;background:rgba(255,255,255,0.05);backdrop-filter:blur(6px) saturate(1.4);-webkit-backdrop-filter:blur(6px) saturate(1.4);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.8),inset 1px 1px 1px -0.5px rgba(255,255,255,0.5),inset -1px -1px 1px -0.5px rgba(255,255,255,0.5),inset 0 0 6px 6px rgba(255,255,255,0.1),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.04);background:rgba(255,255,255,0.11);color:#ffffff">Book a free call</a>
+            <div style="display:grid;gap:12px;margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,0.1)">
+              <h4 style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.42)">Everything in Growth, plus</h4>
+              <ul style="display:grid;gap:11px">
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Unlimited keyword targets</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>6 content pieces a month</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Multi-location map coverage</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Link acquisition + bi-weekly calls</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ bothTab }}" hint-placeholder-val="{{ false }}">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;align-items:start">
+          <article data-plan="true" data-glowhost="true" style="position:relative;display:flex;flex-direction:column;padding:clamp(24px,2.3vw,34px);border-radius:26px;background:rgba(18,16,26,0.66);border:1px solid rgba(255,255,255,0.09);overflow:hidden">
+            <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+            <h3 style="font-size:clamp(22px,2.1vw,28px);line-height:1.1;letter-spacing:-0.025em;font-weight:400;margin-bottom:16px">Launch</h3>
+            <div style="display:flex;align-items:baseline;gap:7px;margin-bottom:14px">
+              <span style="font-size:20px;font-weight:300;color:rgba(255,255,255,0.65)">$</span>
+              <span data-price="1450" style="font-size:clamp(34px,3.4vw,46px);line-height:1;letter-spacing:-0.035em;font-weight:300;font-variant-numeric:tabular-nums">1,450</span>
+              <span style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.45)">per month</span>
+            </div>
+            <p style="font-size:13px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.58);text-wrap:pretty;margin-bottom:24px">Site build rolled into the retainer — nothing to pay up front.</p>
+            <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:50px;border-radius:999px;background:rgba(255,255,255,0.05);backdrop-filter:blur(6px) saturate(1.4);-webkit-backdrop-filter:blur(6px) saturate(1.4);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.8),inset 1px 1px 1px -0.5px rgba(255,255,255,0.5),inset -1px -1px 1px -0.5px rgba(255,255,255,0.5),inset 0 0 6px 6px rgba(255,255,255,0.1),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.04);background:rgba(255,255,255,0.11);color:#ffffff">Book a free call</a>
+            <div style="display:grid;gap:12px;margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,0.1)">
+              <h4 style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.42)">Build + rank</h4>
+              <ul style="display:grid;gap:11px">
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Landing page build included</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Google Business Profile optimization</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>10 keywords + review automation</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Monthly growth report</li>
+              </ul>
+            </div>
+          </article>
+
+          <article data-plan="true" data-glowhost="true" style="position:relative;display:flex;flex-direction:column;padding:clamp(24px,2.3vw,34px);border-radius:26px;background:linear-gradient(160deg,rgba(139,92,246,0.2),rgba(30,27,75,0.5) 55%,rgba(14,12,22,0.72));border:1px solid rgba(196,181,253,0.34);box-shadow:0 24px 90px rgba(139,92,246,0.22);overflow:hidden">
+            <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(196,181,253,0.7),transparent)"></span>
+            <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.46turn,rgba(196,181,253,0.5) 0.63turn,#e9e3ff 0.78turn,#ffffff 0.84turn,#e9e3ff 0.9turn,rgba(196,181,253,0.5) 0.97turn,transparent 1turn);animation:wv-orbit 3s linear infinite;animation-play-state:paused"></span></span>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px">
+              <h3 style="font-size:clamp(22px,2.1vw,28px);line-height:1.1;letter-spacing:-0.025em;font-weight:400">Studio</h3>
+              <span style="flex-shrink:0;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,0.14);font-size:9px;letter-spacing:0.18em;text-transform:uppercase;color:#ffffff">Best value</span>
+            </div>
+            <div style="display:flex;align-items:baseline;gap:7px;margin-bottom:14px">
+              <span style="font-size:20px;font-weight:300;color:rgba(255,255,255,0.7)">$</span>
+              <span data-price="2490" style="font-size:clamp(34px,3.4vw,46px);line-height:1;letter-spacing:-0.035em;font-weight:300;font-variant-numeric:tabular-nums">2,490</span>
+              <span style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.5)">per month</span>
+            </div>
+            <p style="font-size:13px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.68);text-wrap:pretty;margin-bottom:24px">A full site and the Growth retainer, run by one team with one report.</p>
+            <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:50px;border-radius:999px;background:rgba(255,255,255,0.14);backdrop-filter:blur(6px) saturate(1.6);-webkit-backdrop-filter:blur(6px) saturate(1.6);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.12),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.9),inset 1px 1px 1px -0.5px rgba(255,255,255,0.65),inset -1px -1px 1px -0.5px rgba(255,255,255,0.65),inset 0 0 6px 6px rgba(255,255,255,0.14),0 0 14px rgba(0,0,0,0.18);color:#ffffff;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.04);background:rgba(255,255,255,0.22);color:#ffffff">Book a free call</a>
+            <div style="display:grid;gap:12px;margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,0.16)">
+              <h4 style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.55)">Everything in Launch, plus</h4>
+              <ul style="display:grid;gap:11px">
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.82)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:#c4b5fd"></span>Business site build included</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.82)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:#c4b5fd"></span>Everything in the SEO Growth plan</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.82)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:#c4b5fd"></span>2 content pages + CRO tweaks monthly</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.82)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:#c4b5fd"></span>Quarterly redesign sprints</li>
+              </ul>
+            </div>
+          </article>
+
+          <article data-plan="true" data-glowhost="true" style="position:relative;display:flex;flex-direction:column;padding:clamp(24px,2.3vw,34px);border-radius:26px;background:rgba(18,16,26,0.66);border:1px solid rgba(255,255,255,0.09);overflow:hidden">
+            <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+            <h3 style="font-size:clamp(22px,2.1vw,28px);line-height:1.1;letter-spacing:-0.025em;font-weight:400;margin-bottom:16px">Full Partner</h3>
+            <div style="display:flex;align-items:baseline;gap:7px;margin-bottom:14px">
+              <span style="font-size:20px;font-weight:300;color:rgba(255,255,255,0.65)">$</span>
+              <span data-price="4200" style="font-size:clamp(34px,3.4vw,46px);line-height:1;letter-spacing:-0.035em;font-weight:300;font-variant-numeric:tabular-nums">4,200</span>
+              <span style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.45)">per month</span>
+            </div>
+            <p style="font-size:13px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.58);text-wrap:pretty;margin-bottom:24px">We become your in-house web and search team.</p>
+            <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:50px;border-radius:999px;background:rgba(255,255,255,0.05);backdrop-filter:blur(6px) saturate(1.4);-webkit-backdrop-filter:blur(6px) saturate(1.4);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.8),inset 1px 1px 1px -0.5px rgba(255,255,255,0.5),inset -1px -1px 1px -0.5px rgba(255,255,255,0.5),inset 0 0 6px 6px rgba(255,255,255,0.1),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.04);background:rgba(255,255,255,0.11);color:#ffffff">Book a free call</a>
+            <div style="display:grid;gap:12px;margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,0.1)">
+              <h4 style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.42)">Everything in Studio, plus</h4>
+              <ul style="display:grid;gap:11px">
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Custom build + ongoing development</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Everything in SEO Domination</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Dedicated strategist + weekly calls</li>
+                <li style="display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.72)"><span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.4)"></span>Paid search + retargeting management</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </sc-if>
+
+      <p style="max-width:620px;margin:clamp(28px,3.4vw,44px) auto 0;text-align:center;font-size:12px;line-height:1.75;font-weight:300;color:rgba(255,255,255,0.5);text-wrap:pretty">Every plan is confirmed on your free audit call once we've seen your market — and backed by our guarantee: we work for free if you don't see results.</p>
+    </div>
+  </section>
+
+  <section style="position:relative;overflow:hidden;border-top:1px solid rgba(255,255,255,0.07)">
+    <div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(70% 90% at 50% 100%,rgba(139,92,246,0.1),transparent 70%);pointer-events:none"></div>
+    <div style="position:relative;max-width:900px;margin:0 auto;padding:clamp(76px,9vw,140px) clamp(20px,5vw,72px);text-align:center">
+      <h2 style="font-size:clamp(30px,4.8vw,64px);line-height:1.0;letter-spacing:-0.035em;font-weight:300;text-wrap:balance;margin-bottom:22px">See exactly where you're losing Dubai clients.
+        <span style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400">For free.</span>
+      </h2>
+      <p style="max-width:620px;margin:0 auto 32px;font-size:clamp(13px,1.1vw,15px);line-height:1.8;font-weight:300;color:rgba(255,255,255,0.7);text-wrap:pretty">Book a free 20-minute audit call. We'll review your site and your rankings, show you what your competitors are doing that you're not, and tell you whether you need a rebuild, an SEO retainer, or both.</p>
+      <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 40px;border-radius:999px;background:rgba(255,255,255,0.1);backdrop-filter:blur(6px) saturate(1.6);-webkit-backdrop-filter:blur(6px) saturate(1.6);box-shadow:0 0 8px rgba(0,0,0,0.03),0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),inset 0 0 2px 2px rgba(255,255,255,0.06),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:12px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.16);color:#ffffff">Book a free call</a>
+    </div>
+  </section>
+
+  <section id="contact" style="position:relative;padding:clamp(76px,9vw,148px) clamp(20px,5vw,72px);border-top:1px solid rgba(255,255,255,0.07);scroll-margin-top:80px">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(32px,4vw,72px);max-width:1240px;margin:0 auto">
+      <div>
+        <div style="display:inline-flex;align-items:center;gap:10px;font-size:11px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(255,255,255,0.45)">
+          <span style="display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6"></span>Contact
+        </div>
+        <h2 style="margin-top:18px;font-size:clamp(32px,4.8vw,66px);line-height:0.98;letter-spacing:-0.035em;font-weight:300">Contact
+          <span style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400">us</span>
+        </h2>
+        <p style="max-width:340px;margin-top:20px;font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6);text-wrap:pretty">Tell us about your studio, the site you need, and the searches you want to own. We reply within one business day.</p>
+        <div style="display:grid;gap:14px;margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,0.09)">
+          <a href="tel:+917305876343" style="font-size:15px;font-weight:300;letter-spacing:0.02em;color:rgba(255,255,255,0.82)">+91 7305876343</a>
+          <a href="mailto:whitevoidagency@gmail.com" style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(255,255,255,0.82);word-break:break-word">whitevoidagency@gmail.com</a>
+        </div>
+      </div>
+
+      <div style="position:relative;padding:clamp(24px,2.6vw,40px);border-radius:28px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.1);backdrop-filter:blur(14px);overflow:hidden">
+        <span style="position:absolute;top:0;left:24px;right:24px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.28),transparent)"></span>
+        <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;align-items:flex-start;gap:18px;min-height:300px;justify-content:center">
+            <p style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(26px,3vw,38px);line-height:1.15">Thanks — we'll be in touch within one business day.</p>
+            <button type="button" onClick="{{ resetForm }}" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 28px;border-radius:999px;border:0;background:rgba(255,255,255,0.05);backdrop-filter:blur(6px) saturate(1.4);-webkit-backdrop-filter:blur(6px) saturate(1.4);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.8),inset 1px 1px 1px -0.5px rgba(255,255,255,0.5),inset -1px -1px 1px -0.5px rgba(255,255,255,0.5),inset 0 0 6px 6px rgba(255,255,255,0.1);color:#ffffff;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;cursor:pointer;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.04);background:rgba(255,255,255,0.11)">Send another</button>
+          </div>
+        </sc-if>
+        <sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+          <form onSubmit="{{ submit }}" style="display:grid;gap:22px">
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:22px">
+              <label style="display:grid;gap:9px">
+                <span style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.45)">First name</span>
+                <input type="text" name="first" autocomplete="given-name" style="height:38px;font-size:14px;font-weight:300;border-bottom:1px solid rgba(255,255,255,0.2)">
+              </label>
+              <label style="display:grid;gap:9px">
+                <span style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.45)">Last name</span>
+                <input type="text" name="last" autocomplete="family-name" style="height:38px;font-size:14px;font-weight:300;border-bottom:1px solid rgba(255,255,255,0.2)">
+              </label>
+            </div>
+            <label style="display:grid;gap:9px">
+              <span style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.45)">Email *</span>
+              <input type="email" name="email" required="true" autocomplete="email" style="height:38px;font-size:14px;font-weight:300;border-bottom:1px solid rgba(255,255,255,0.2)">
+            </label>
+            <label style="display:grid;gap:9px">
+              <span style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.45)">Message *</span>
+              <textarea name="message" rows="4" required="true" placeholder="Do you need a new site, better rankings, or both?" style="padding:10px 0;font-size:14px;font-weight:300;line-height:1.6;resize:vertical;border-bottom:1px solid rgba(255,255,255,0.2)"></textarea>
+            </label>
+            <button type="submit" style="position:relative;justify-self:start;display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 36px;border-radius:999px;border:0;background:rgba(255,255,255,0.1);backdrop-filter:blur(6px) saturate(1.6);-webkit-backdrop-filter:blur(6px) saturate(1.6);box-shadow:0 0 8px rgba(0,0,0,0.03),0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:12px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;cursor:pointer;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.16)">Submit</button>
+          </form>
+        </sc-if>
+      </div>
+    </div>
+  </section>
+</main>
+</sc-if>
+
+<sc-if value="{{ isPrivacy }}" hint-placeholder-val="{{ false }}">
+<main style="position:relative;z-index:2;padding-top:70px">
+  <section style="position:relative;padding:clamp(64px,8vw,120px) clamp(20px,5vw,72px) clamp(40px,5vw,64px);overflow:hidden">
+    <div style="max-width:820px;margin:0 auto">
+      <a href="#top" onClick="{{ nav.home }}" style="display:inline-flex;align-items:center;gap:9px;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.6)">← Back to home</a>
+      <h1 style="margin-top:22px;font-size:clamp(38px,6vw,80px);line-height:0.98;letter-spacing:-0.035em;font-weight:300">Privacy
+        <span style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400">Policy</span>
+      </h1>
+    </div>
+  </section>
+
+  <section style="padding:0 clamp(20px,5vw,72px) clamp(76px,9vw,140px)">
+    <div style="max-width:820px;margin:0 auto;display:grid;gap:44px">
+      <div style="display:grid;gap:14px">
+        <h2 style="font-size:clamp(19px,2vw,26px);line-height:1.2;letter-spacing:-0.02em;font-weight:400">A legal disclaimer</h2>
+        <p style="font-size:14px;line-height:1.85;font-weight:300;color:rgba(255,255,255,0.64);text-wrap:pretty">The explanations and information provided on this page are only general and high-level explanations and information on how to write your own document of a Privacy Policy. You should not rely on this article as legal advice or as recommendations regarding what you should actually do, because we cannot know in advance what are the specific privacy policies you wish to establish between your business and your customers and visitors. We recommend that you seek legal advice to help you understand and to assist you in the creation of your own Privacy Policy.</p>
+      </div>
+      <div style="display:grid;gap:14px;padding-top:36px;border-top:1px solid rgba(255,255,255,0.09)">
+        <h2 style="font-size:clamp(19px,2vw,26px);line-height:1.2;letter-spacing:-0.02em;font-weight:400">Privacy Policy — the basics</h2>
+        <p style="font-size:14px;line-height:1.85;font-weight:300;color:rgba(255,255,255,0.64);text-wrap:pretty">Having said that, a privacy policy is a statement that discloses some or all of the ways a website collects, uses, discloses, processes, and manages the data of its visitors and customers. It usually also includes a statement regarding the website's commitment to protecting its visitors' or customers' privacy, and an explanation about the different mechanisms the website is implementing in order to protect privacy.</p>
+        <p style="font-size:14px;line-height:1.85;font-weight:300;color:rgba(255,255,255,0.64);text-wrap:pretty">Different jurisdictions have different legal obligations of what must be included in a Privacy Policy. You are responsible to make sure you are following the relevant legislation to your activities and location.</p>
+      </div>
+      <div style="display:grid;gap:14px;padding-top:36px;border-top:1px solid rgba(255,255,255,0.09)">
+        <h2 style="font-size:clamp(19px,2vw,26px);line-height:1.2;letter-spacing:-0.02em;font-weight:400">What to include in the Privacy Policy</h2>
+        <p style="font-size:14px;line-height:1.85;font-weight:300;color:rgba(255,255,255,0.64);text-wrap:pretty">Generally speaking, a Privacy Policy often addresses these types of issues: the types of information the website is collecting and the manner in which it collects the data; an explanation about why is the website collecting these types of information; what are the website's practices on sharing the information with third parties; ways in which your visitors and customers can exercise their rights according to the relevant privacy legislation; the specific practices regarding minors' data collection; and much, much more.</p>
+      </div>
+      <div style="position:relative;padding:clamp(22px,2.4vw,32px);border-radius:24px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden">
+        <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+        <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6)">Questions about how we handle your data? Email
+          <a href="mailto:whitevoidagency@gmail.com" style="color:#c4b5fd;text-decoration:underline;text-underline-offset:3px">whitevoidagency@gmail.com</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+</sc-if>
+
+<sc-if value="{{ isA11y }}" hint-placeholder-val="{{ false }}">
+<main style="position:relative;z-index:2;padding-top:70px">
+  <section style="position:relative;padding:clamp(64px,8vw,120px) clamp(20px,5vw,72px) clamp(40px,5vw,64px);overflow:hidden">
+    <div style="max-width:820px;margin:0 auto">
+      <a href="#top" onClick="{{ nav.home }}" style="display:inline-flex;align-items:center;gap:9px;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.6)">← Back to home</a>
+      <h1 style="margin-top:22px;font-size:clamp(38px,6vw,80px);line-height:0.98;letter-spacing:-0.035em;font-weight:300">Accessibility
+        <span style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400">Statement</span>
+      </h1>
+      <p style="margin-top:20px;font-size:13px;letter-spacing:0.06em;color:rgba(255,255,255,0.5)">Last updated [enter relevant date]</p>
+    </div>
+  </section>
+
+  <section style="padding:0 clamp(20px,5vw,72px) clamp(76px,9vw,140px)">
+    <div style="max-width:820px;margin:0 auto;display:grid;gap:44px">
+      <p style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(22px,2.8vw,34px);line-height:1.25;text-wrap:pretty">We at WHITEVOID are working to make our site
+        <a href="http://WWW.WHITEVOID.AGENCY" style="text-decoration:underline;text-underline-offset:4px">www.whitevoid.agency</a> accessible to people with disabilities.
+      </p>
+      <div style="display:grid;gap:14px;padding-top:36px;border-top:1px solid rgba(255,255,255,0.09)">
+        <h2 style="font-size:clamp(19px,2vw,26px);line-height:1.2;letter-spacing:-0.02em;font-weight:400">What web accessibility is</h2>
+        <p style="font-size:14px;line-height:1.85;font-weight:300;color:rgba(255,255,255,0.64);text-wrap:pretty">An accessible site allows visitors with disabilities to browse the site with the same or a similar level of ease and enjoyment as other visitors. This can be achieved with the capabilities of the system on which the site is operating, and through assistive technologies.</p>
+      </div>
+      <div style="display:grid;gap:20px;padding-top:36px;border-top:1px solid rgba(255,255,255,0.09)">
+        <h2 style="font-size:clamp(19px,2vw,26px);line-height:1.2;letter-spacing:-0.02em;font-weight:400">Accessibility adjustments on this site</h2>
+        <p style="font-size:14px;line-height:1.85;font-weight:300;color:rgba(255,255,255,0.64);text-wrap:pretty">We have adapted this site in accordance with WCAG [2.0 / 2.1 / 2.2 — select relevant option] guidelines, and have made the site accessible to the level of [A / AA / AAA — select relevant option]. This site's contents have been adapted to work with assistive technologies, such as screen readers and keyboard use. As part of this effort, we have also:</p>
+        <ul style="display:grid;gap:12px">
+          <li style="display:flex;align-items:flex-start;gap:14px;font-size:14px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.72)">
+            <span style="flex-shrink:0;margin-top:9px;display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6"></span>Used the Accessibility Wizard to find and fix potential accessibility issues
+          </li>
+          <li style="display:flex;align-items:flex-start;gap:14px;font-size:14px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.72)">
+            <span style="flex-shrink:0;margin-top:9px;display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6"></span>Set the language of the site
+          </li>
+          <li style="display:flex;align-items:flex-start;gap:14px;font-size:14px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.72)">
+            <span style="flex-shrink:0;margin-top:9px;display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6"></span>Set the content order of the site's pages
+          </li>
+          <li style="display:flex;align-items:flex-start;gap:14px;font-size:14px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.72)">
+            <span style="flex-shrink:0;margin-top:9px;display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6"></span>Defined clear heading structures on all of the site's pages
+          </li>
+          <li style="display:flex;align-items:flex-start;gap:14px;font-size:14px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.72)">
+            <span style="flex-shrink:0;margin-top:9px;display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6"></span>Added alternative text to images
+          </li>
+          <li style="display:flex;align-items:flex-start;gap:14px;font-size:14px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.72)">
+            <span style="flex-shrink:0;margin-top:9px;display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6"></span>Implemented color combinations that meet the required color contrast
+          </li>
+          <li style="display:flex;align-items:flex-start;gap:14px;font-size:14px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.72)">
+            <span style="flex-shrink:0;margin-top:9px;display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6"></span>Reduced the use of motion on the site
+          </li>
+          <li style="display:flex;align-items:flex-start;gap:14px;font-size:14px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.72)">
+            <span style="flex-shrink:0;margin-top:9px;display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6"></span>Ensured all videos, audio, and files on the site are accessible
+          </li>
+        </ul>
+      </div>
+      <div style="position:relative;padding:clamp(22px,2.4vw,32px);border-radius:24px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden">
+        <span style="position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+        <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6)">Found a barrier on this site? Tell us at
+          <a href="mailto:whitevoidagency@gmail.com" style="color:#c4b5fd;text-decoration:underline;text-underline-offset:3px">whitevoidagency@gmail.com</a> and we'll fix it.
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+</sc-if>
+
+<sc-if value="{{ isWebDesign }}" hint-placeholder-val="{{ false }}">
+<main style="position:relative;z-index:2;padding-top:70px">
+  <section style="position:relative;padding:clamp(56px,7vw,104px) clamp(20px,5vw,72px) clamp(40px,5vw,64px)">
+    <div style="max-width:900px;margin:0 auto">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:11px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(255,255,255,0.45)">
+        <span style="display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6"></span>
+        <a href="#top" onClick="{{ nav.home }}" style="color:rgba(255,255,255,0.45)">Whitevoid</a>
+        <span style="color:rgba(255,255,255,0.28)">/</span>
+        <span>Web Design</span>
+      </div>
+      <h1 style="margin-top:20px;font-size:clamp(38px,6.2vw,80px);line-height:0.98;letter-spacing:-0.035em;font-weight:300;text-wrap:balance">Web design in
+        <span style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400">Dubai</span>
+      </h1>
+      <p style="max-width:600px;margin-top:24px;font-size:clamp(14px,1.2vw,16px);line-height:1.8;font-weight:300;color:rgba(255,255,255,0.7);text-wrap:pretty">Property and interior studios in Dubai lose buyers to slow, generic websites. We design and build sites that load fast on mobile data, read credibly to a serious buyer, and turn search traffic into booked viewings.</p>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:34px">
+        <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 36px;border-radius:999px;background:rgba(255,255,255,0.1);backdrop-filter:blur(6px) saturate(1.6);-webkit-backdrop-filter:blur(6px) saturate(1.6);box-shadow:0 0 8px rgba(0,0,0,0.03),0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:12px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.16);color:#ffffff">Book a free call</a>
+        <a href="#pricing" onClick="{{ nav.pricingWeb }}" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 36px;border-radius:999px;background:rgba(255,255,255,0.03);backdrop-filter:blur(6px) saturate(1.4);-webkit-backdrop-filter:blur(6px) saturate(1.4);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.7),inset 1px 1px 1px -0.5px rgba(255,255,255,0.45),inset -1px -1px 1px -0.5px rgba(255,255,255,0.45),inset 0 0 6px 6px rgba(255,255,255,0.08),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:12px;font-weight:400;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.09);color:#ffffff">See web dev plans</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:clamp(40px,5vw,64px) clamp(20px,5vw,72px)">
+    <div style="max-width:1240px;margin:0 auto">
+      <h2 style="font-size:clamp(24px,3.2vw,40px);line-height:1.05;letter-spacing:-0.03em;font-weight:300;margin-bottom:clamp(24px,3vw,40px)">Who we build for</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px">
+        <article data-glowhost="true" style="position:relative;padding:clamp(22px,2.2vw,32px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:background .3s ease" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:22px;right:22px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <h3 style="font-size:19px;line-height:1.2;letter-spacing:-0.015em;font-weight:400;margin-bottom:10px">Real estate brokerages</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6);text-wrap:pretty">Listing pages, district guides and agent profiles that hold up next to the portals — with lead capture that reaches your team in seconds.</p>
+        </article>
+        <article data-glowhost="true" style="position:relative;padding:clamp(22px,2.2vw,32px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:background .3s ease" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:22px;right:22px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <h3 style="font-size:19px;line-height:1.2;letter-spacing:-0.015em;font-weight:400;margin-bottom:10px">Interior design studios</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6);text-wrap:pretty">Portfolio-first sites where the work is the argument — big imagery that still loads fast, and enquiry flows that qualify before the first call.</p>
+        </article>
+        <article data-glowhost="true" style="position:relative;padding:clamp(22px,2.2vw,32px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:background .3s ease" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:22px;right:22px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <h3 style="font-size:19px;line-height:1.2;letter-spacing:-0.015em;font-weight:400;margin-bottom:10px">Off-plan &amp; developer sales</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6);text-wrap:pretty">Launch pages that go live in days, hold a payment plan and floor plans clearly, and stay fast when the ad spend arrives.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:clamp(40px,5vw,64px) clamp(20px,5vw,72px)">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(28px,4vw,64px);max-width:1240px;margin:0 auto">
+      <div>
+        <h2 style="font-size:clamp(24px,3.2vw,40px);line-height:1.05;letter-spacing:-0.03em;font-weight:300">What's included</h2>
+        <p style="max-width:380px;margin-top:16px;font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.55);text-wrap:pretty">Every build ships with the technical foundation that local SEO needs — so if you add the retainer later, nothing has to be rebuilt.</p>
+      </div>
+      <ul style="display:grid;gap:0;align-content:start">
+        <li style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,0.09);font-size:14px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.75)"><span style="flex-shrink:0;font-size:10px;letter-spacing:0.16em;color:#8b5cf6;padding-top:4px">01</span>Custom design system — type, colour and components, not a template</li>
+        <li style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,0.09);font-size:14px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.75)"><span style="flex-shrink:0;font-size:10px;letter-spacing:0.16em;color:#8b5cf6;padding-top:4px">02</span>Mobile-first responsive build, tested on real devices</li>
+        <li style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,0.09);font-size:14px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.75)"><span style="flex-shrink:0;font-size:10px;letter-spacing:0.16em;color:#8b5cf6;padding-top:4px">03</span>Core Web Vitals pass — speed is a ranking factor, not a nice-to-have</li>
+        <li style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,0.09);font-size:14px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.75)"><span style="flex-shrink:0;font-size:10px;letter-spacing:0.16em;color:#8b5cf6;padding-top:4px">04</span>On-page SEO structure, schema and clean indexable markup</li>
+        <li style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,0.09);font-size:14px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.75)"><span style="flex-shrink:0;font-size:10px;letter-spacing:0.16em;color:#8b5cf6;padding-top:4px">05</span>Enquiry forms, WhatsApp handoff and analytics wired up</li>
+        <li style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,0.09);border-bottom:1px solid rgba(255,255,255,0.09);font-size:14px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.75)"><span style="flex-shrink:0;font-size:10px;letter-spacing:0.16em;color:#8b5cf6;padding-top:4px">06</span>CMS your team can edit, plus training and documentation</li>
+      </ul>
+    </div>
+  </section>
+
+  <section style="padding:clamp(40px,5vw,64px) clamp(20px,5vw,72px)">
+    <div style="max-width:900px;margin:0 auto">
+      <h2 style="font-size:clamp(24px,3.2vw,40px);line-height:1.05;letter-spacing:-0.03em;font-weight:300;margin-bottom:clamp(20px,2.6vw,32px)">Common questions</h2>
+      <div style="display:grid;gap:0">
+        <div style="display:grid;gap:10px;padding:24px 0;border-top:1px solid rgba(255,255,255,0.09)">
+          <h3 style="font-size:16px;line-height:1.3;font-weight:400;letter-spacing:-0.01em">How long does a website take?</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.62);text-wrap:pretty">A landing page is usually 1–2 weeks. A full studio site runs 3–5 weeks depending on how fast content and feedback come back. Custom builds with search and CRM work are scoped on the call.</p>
+        </div>
+        <div style="display:grid;gap:10px;padding:24px 0;border-top:1px solid rgba(255,255,255,0.09)">
+          <h3 style="font-size:16px;line-height:1.3;font-weight:400;letter-spacing:-0.01em">Do you write the copy?</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.62);text-wrap:pretty">Yes — structure and page copy are part of the build, written around the searches your buyers actually use. You review and approve everything before launch.</p>
+        </div>
+        <div style="display:grid;gap:10px;padding:24px 0;border-top:1px solid rgba(255,255,255,0.09)">
+          <h3 style="font-size:16px;line-height:1.3;font-weight:400;letter-spacing:-0.01em">Will the site rank on its own?</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.62);text-wrap:pretty">A fast, well-structured site is the foundation, and it helps immediately. Outranking established competitors in Dubai takes ongoing work — that's what
+            <a href="#localseo" onClick="{{ nav.localseo }}" style="color:#c4b5fd;text-decoration:underline;text-underline-offset:3px">local SEO</a> is for.
+          </p>
+        </div>
+        <div style="display:grid;gap:10px;padding:24px 0;border-top:1px solid rgba(255,255,255,0.09);border-bottom:1px solid rgba(255,255,255,0.09)">
+          <h3 style="font-size:16px;line-height:1.3;font-weight:400;letter-spacing:-0.01em">Do I own the site?</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.62);text-wrap:pretty">Completely. You own the domain, the hosting and the code. No platform lock-in and no hostage fees if you ever leave.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:clamp(40px,5vw,64px) clamp(20px,5vw,72px) clamp(76px,9vw,130px)">
+    <div style="position:relative;max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px;padding:clamp(26px,3vw,44px);border-radius:28px;background:linear-gradient(115deg,rgba(139,92,246,0.16),rgba(30,27,75,0.32) 60%,rgba(255,255,255,0.03));border:1px solid rgba(255,255,255,0.11);overflow:hidden">
+      <span style="position:absolute;top:0;left:22px;right:22px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.3),transparent)"></span>
+      <div style="max-width:560px">
+        <h2 style="font-size:clamp(22px,2.6vw,34px);line-height:1.1;letter-spacing:-0.025em;font-weight:300;margin-bottom:12px">Got a site nobody can find?</h2>
+        <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.68);text-wrap:pretty">A build is only half the job. See how we get Dubai studios into the top three map results — and what happens if we don't.</p>
+      </div>
+      <a href="#localseo" onClick="{{ nav.localseo }}" style="position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:50px;padding:0 30px;border-radius:999px;background:rgba(255,255,255,0.08);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.14);color:#ffffff">Local SEO in Dubai
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"></path></svg>
+      </a>
+    </div>
+  </section>
+</main>
+</sc-if>
+
+<sc-if value="{{ isLocalSeo }}" hint-placeholder-val="{{ false }}">
+<main style="position:relative;z-index:2;padding-top:70px">
+  <section style="position:relative;padding:clamp(56px,7vw,104px) clamp(20px,5vw,72px) clamp(40px,5vw,64px)">
+    <div style="max-width:900px;margin:0 auto">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:11px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(255,255,255,0.45)">
+        <span style="display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6"></span>
+        <a href="#top" onClick="{{ nav.home }}" style="color:rgba(255,255,255,0.45)">Whitevoid</a>
+        <span style="color:rgba(255,255,255,0.28)">/</span>
+        <span>Local SEO</span>
+      </div>
+      <h1 style="margin-top:20px;font-size:clamp(38px,6.2vw,80px);line-height:0.98;letter-spacing:-0.035em;font-weight:300;text-wrap:balance">Local SEO in
+        <span style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400">Dubai</span>
+      </h1>
+      <p style="max-width:600px;margin-top:24px;font-size:clamp(14px,1.2vw,16px);line-height:1.8;font-weight:300;color:rgba(255,255,255,0.7);text-wrap:pretty">Around 80% of clicks in local search go to the top three map results. We get you there for the searches your buyers actually type — and we work for free if you don't see results.</p>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:34px">
+        <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 36px;border-radius:999px;background:rgba(255,255,255,0.1);backdrop-filter:blur(6px) saturate(1.6);-webkit-backdrop-filter:blur(6px) saturate(1.6);box-shadow:0 0 8px rgba(0,0,0,0.03),0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:12px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.16);color:#ffffff">Book a free call</a>
+        <a href="#pricing" onClick="{{ nav.pricingSeo }}" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 36px;border-radius:999px;background:rgba(255,255,255,0.03);backdrop-filter:blur(6px) saturate(1.4);-webkit-backdrop-filter:blur(6px) saturate(1.4);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.7),inset 1px 1px 1px -0.5px rgba(255,255,255,0.45),inset -1px -1px 1px -0.5px rgba(255,255,255,0.45),inset 0 0 6px 6px rgba(255,255,255,0.08),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:12px;font-weight:400;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.09);color:#ffffff">See SEO plans</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:clamp(40px,5vw,64px) clamp(20px,5vw,72px)">
+    <div style="max-width:1240px;margin:0 auto">
+      <h2 style="font-size:clamp(24px,3.2vw,40px);line-height:1.05;letter-spacing:-0.03em;font-weight:300;margin-bottom:clamp(24px,3vw,40px)">Where your leads come from</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px">
+        <article data-glowhost="true" style="position:relative;padding:clamp(22px,2.2vw,32px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:background .3s ease" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:22px;right:22px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <h3 style="font-size:19px;line-height:1.2;letter-spacing:-0.015em;font-weight:400;margin-bottom:10px">The map pack</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6);text-wrap:pretty">Three results sit above everything else on a phone. We optimise your Google Business Profile, categories, service areas and posting cadence to get you in them.</p>
+        </article>
+        <article data-glowhost="true" style="position:relative;padding:clamp(22px,2.2vw,32px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:background .3s ease" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:22px;right:22px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <h3 style="font-size:19px;line-height:1.2;letter-spacing:-0.015em;font-weight:400;margin-bottom:10px">District searches</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6);text-wrap:pretty">Marina, Downtown, JVC, Business Bay — buyers search by area and budget. We build the pages that answer those queries specifically.</p>
+        </article>
+        <article data-glowhost="true" style="position:relative;padding:clamp(22px,2.2vw,32px);border-radius:26px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);overflow:hidden;transition:background .3s ease" style-hover="background:rgba(255,255,255,0.07)">
+          <span style="position:absolute;top:0;left:22px;right:22px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.26),transparent)"></span>
+          <span data-glow="true" aria-hidden="true" style="position:absolute;inset:1px;padding:1.5px;border-radius:25px;opacity:0;transition:opacity .45s ease;pointer-events:none;overflow:hidden;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor"><span style="position:absolute;top:50%;left:50%;width:190%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,rgba(139,92,246,0.35) 0.66turn,rgba(196,181,253,0.95) 0.79turn,#ffffff 0.84turn,rgba(196,181,253,0.95) 0.89turn,rgba(139,92,246,0.35) 0.97turn,transparent 1turn);animation:wv-orbit 3.4s linear infinite;animation-play-state:paused"></span></span>
+          <h3 style="font-size:19px;line-height:1.2;letter-spacing:-0.015em;font-weight:400;margin-bottom:10px">AI &amp; voice results</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6);text-wrap:pretty">More buyers ask an assistant before they open a browser. We structure your data so you're the answer it gives, not a competitor.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:clamp(40px,5vw,64px) clamp(20px,5vw,72px)">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(28px,4vw,64px);max-width:1240px;margin:0 auto">
+      <div>
+        <h2 style="font-size:clamp(24px,3.2vw,40px);line-height:1.05;letter-spacing:-0.03em;font-weight:300">How the retainer runs</h2>
+        <p style="max-width:380px;margin-top:16px;font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.55);text-wrap:pretty">Month one is foundation work. From month two you should see movement, and you'll see the numbers either way — every month, in plain language.</p>
+      </div>
+      <ul style="display:grid;gap:0;align-content:start">
+        <li style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,0.09);font-size:14px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.75)"><span style="flex-shrink:0;font-size:10px;letter-spacing:0.16em;color:#8b5cf6;padding-top:4px">01</span>Technical audit and fixes — indexing, structure, speed</li>
+        <li style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,0.09);font-size:14px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.75)"><span style="flex-shrink:0;font-size:10px;letter-spacing:0.16em;color:#8b5cf6;padding-top:4px">02</span>Keyword and competitor mapping by district and intent</li>
+        <li style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,0.09);font-size:14px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.75)"><span style="flex-shrink:0;font-size:10px;letter-spacing:0.16em;color:#8b5cf6;padding-top:4px">03</span>Google Business Profile optimisation and weekly posts</li>
+        <li style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,0.09);font-size:14px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.75)"><span style="flex-shrink:0;font-size:10px;letter-spacing:0.16em;color:#8b5cf6;padding-top:4px">04</span>Content pages written to rank and to be read</li>
+        <li style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,0.09);font-size:14px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.75)"><span style="flex-shrink:0;font-size:10px;letter-spacing:0.16em;color:#8b5cf6;padding-top:4px">05</span>Automated review requests to grow your Google rating</li>
+        <li style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,0.09);border-bottom:1px solid rgba(255,255,255,0.09);font-size:14px;line-height:1.6;font-weight:300;color:rgba(255,255,255,0.75)"><span style="flex-shrink:0;font-size:10px;letter-spacing:0.16em;color:#8b5cf6;padding-top:4px">06</span>Monthly report on rankings, traffic and leads</li>
+      </ul>
+    </div>
+  </section>
+
+  <section style="padding:clamp(40px,5vw,64px) clamp(20px,5vw,72px)">
+    <div style="max-width:900px;margin:0 auto">
+      <h2 style="font-size:clamp(24px,3.2vw,40px);line-height:1.05;letter-spacing:-0.03em;font-weight:300;margin-bottom:clamp(20px,2.6vw,32px)">Common questions</h2>
+      <div style="display:grid;gap:0">
+        <div style="display:grid;gap:10px;padding:24px 0;border-top:1px solid rgba(255,255,255,0.09)">
+          <h3 style="font-size:16px;line-height:1.3;font-weight:400;letter-spacing:-0.01em">How long until I rank?</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.62);text-wrap:pretty">Map placement can move within 4–8 weeks. Competitive district keywords usually take 3–6 months. Anyone promising page one in a fortnight is selling you something else.</p>
+        </div>
+        <div style="display:grid;gap:10px;padding:24px 0;border-top:1px solid rgba(255,255,255,0.09)">
+          <h3 style="font-size:16px;line-height:1.3;font-weight:400;letter-spacing:-0.01em">What does the guarantee actually mean?</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.62);text-wrap:pretty">We agree the targets with you on the audit call before you sign. If we miss them, we keep working at no charge until we hit them.</p>
+        </div>
+        <div style="display:grid;gap:10px;padding:24px 0;border-top:1px solid rgba(255,255,255,0.09)">
+          <h3 style="font-size:16px;line-height:1.3;font-weight:400;letter-spacing:-0.01em">Do you need access to my website?</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.62);text-wrap:pretty">Yes — CMS, analytics and Search Console. If your current site is too slow or too locked down to fix, we'll tell you honestly and quote a
+            <a href="#webdesign" onClick="{{ nav.webdesign }}" style="color:#c4b5fd;text-decoration:underline;text-underline-offset:3px">rebuild</a> instead of billing you for a retainer that can't work.
+          </p>
+        </div>
+        <div style="display:grid;gap:10px;padding:24px 0;border-top:1px solid rgba(255,255,255,0.09);border-bottom:1px solid rgba(255,255,255,0.09)">
+          <h3 style="font-size:16px;line-height:1.3;font-weight:400;letter-spacing:-0.01em">Which areas do you cover?</h3>
+          <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.62);text-wrap:pretty">All of Dubai, and the wider UAE on request. Multi-location coverage across several districts is part of the Domination plan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:clamp(40px,5vw,64px) clamp(20px,5vw,72px) clamp(76px,9vw,130px)">
+    <div style="position:relative;max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px;padding:clamp(26px,3vw,44px);border-radius:28px;background:linear-gradient(115deg,rgba(139,92,246,0.16),rgba(30,27,75,0.32) 60%,rgba(255,255,255,0.03));border:1px solid rgba(255,255,255,0.11);overflow:hidden">
+      <span style="position:absolute;top:0;left:22px;right:22px;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.3),transparent)"></span>
+      <div style="max-width:560px">
+        <h2 style="font-size:clamp(22px,2.6vw,34px);line-height:1.1;letter-spacing:-0.025em;font-weight:300;margin-bottom:12px">Rankings won't fix a weak site</h2>
+        <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.68);text-wrap:pretty">If traffic arrives and nobody enquires, the problem is the page. See how we design and build sites that convert Dubai buyers.</p>
+      </div>
+      <a href="#webdesign" onClick="{{ nav.webdesign }}" style="position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:50px;padding:0 30px;border-radius:999px;background:rgba(255,255,255,0.08);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.14);color:#ffffff">Web design in Dubai
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"></path></svg>
+      </a>
+    </div>
+  </section>
+</main>
+</sc-if>
+
+<sc-if value="{{ isDetail }}" hint-placeholder-val="{{ false }}">
+<main style="position:relative;z-index:2;padding-top:70px">
+  <sc-if value="{{ detailIsPricing }}" hint-placeholder-val="{{ false }}">
+  <section style="padding:clamp(40px,5vw,72px) clamp(20px,5vw,72px) clamp(28px,3.4vw,48px)">
+    <div style="max-width: 1240px; margin: 0 auto; position: relative">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:11px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(255,255,255,0.4)">
+          <a href="#top" onClick="{{ nav.home }}" style="color:rgba(255,255,255,0.4)">Whitevoid</a>
+          <span style="color:rgba(255,255,255,0.24)">/</span>
+          <span>{{ detailKicker }}</span>
+        </div>
+        <button type="button" onClick="{{ closeDetail }}" style="position:relative;display:inline-flex;align-items:center;gap:11px;height:44px;padding:0 22px;border:0;border-radius:999px;background:rgba(255,255,255,0.06);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);box-shadow:inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12);color:#ffffff;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;cursor:pointer;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.13)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>
+          Back
+        </button>
+      </div>
+
+      <h1 style="margin-top:clamp(22px,3vw,38px);max-width:900px;font-size:clamp(34px,6vw,76px);line-height:0.98;letter-spacing:-0.038em;font-weight:300;text-wrap:balance">{{ detailTitle }}</h1>
+
+      <sc-if value="{{ detailIsPricing }}" hint-placeholder-val="{{ false }}">
+        <p style="display:flex;align-items:baseline;gap:10px;margin-top:22px">
+          <span style="font-size:clamp(30px,3.4vw,46px);line-height:1;letter-spacing:-0.03em;font-weight:300">{{ detailPrice }}</span>
+          <span style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.45)">{{ detailCadence }}</span>
+        </p>
+      </sc-if>
+
+      <p style="max-width:660px;margin-top:24px;font-size:clamp(14px,1.2vw,17px);line-height:1.8;font-weight:300;color:rgba(255,255,255,0.68);text-wrap:pretty">{{ detailLede }}</p>
+    </div>
+  </section>
+
+  </sc-if>
+
+  <sc-if value="{{ detailIsService }}" hint-placeholder-val="{{ false }}">
+    <section data-stage-outer="true" style="position:relative;height:calc(100vh - 70px);overflow:hidden">
+      <div style="position:relative;height:100%;display:flex;flex-direction:column;overflow:hidden">
+
+        <div style="flex-shrink:0;padding:clamp(26px,3.6vw,56px) clamp(20px,5vw,72px) clamp(20px,2.8vw,40px)">
+          <div style="max-width:1240px;margin:0 auto">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px">
+              <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:11px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(255,255,255,0.4)">
+                <a href="#top" onClick="{{ nav.home }}" style="color:rgba(255,255,255,0.4)">Whitevoid</a>
+                <span style="color:rgba(255,255,255,0.24)">/</span>
+                <span>{{ detailKicker }}</span>
+              </div>
+              <button type="button" onClick="{{ closeDetail }}" style="position:relative;display:inline-flex;align-items:center;gap:11px;height:44px;padding:0 22px;border:0;border-radius:999px;background:rgba(255,255,255,0.06);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);box-shadow:inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12);color:#ffffff;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;cursor:pointer;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.13)">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>
+                Back
+              </button>
+            </div>
+            <h1 style="margin-top:clamp(16px,2.4vw,32px);max-width:900px;font-size:clamp(32px,5.2vw,68px);line-height:0.98;letter-spacing:-0.038em;font-weight:300;text-wrap:balance">{{ detailTitle }}</h1>
+            <p style="max-width:660px;margin-top:clamp(12px,1.6vw,20px);font-size:clamp(13px,1.1vw,16px);line-height:1.7;font-weight:300;color:rgba(255,255,255,0.68);text-wrap:pretty">{{ detailLede }}</p>
+          </div>
+        </div>
+
+        <div style="flex:1;min-height:0;position:relative;border-top:1px solid rgba(255,255,255,0.08)">
+          <div style="display:grid;grid-template-columns:{{ detailCols }};gap:clamp(24px,4vw,72px);max-width:1240px;height:100%;margin:0 auto;padding:0 clamp(20px,5vw,72px)">
+
+            <div style="{{ detailAsideStyle }}">
+              <div style="position:relative;width:min(100%,340px);aspect-ratio:1;max-height:46vh;margin:0 auto">
+                <span aria-hidden="true" style="position:absolute;inset:-9%;border-radius:50%;border:1px solid rgba(196,181,253,0.09)"></span>
+                <span aria-hidden="true" style="position:absolute;inset:-3%;border-radius:50%;border:1px solid rgba(196,181,253,0.14)"></span>
+                <span aria-hidden="true" style="position:absolute;top:6%;left:-2%;width:9px;height:9px;border-radius:50%;background:rgba(196,181,253,0.5)"></span>
+                <span aria-hidden="true" style="position:absolute;bottom:12%;right:-4%;width:6px;height:6px;border-radius:50%;background:#c4b5fd;box-shadow:0 0 12px rgba(196,181,253,0.9)"></span>
+                <span aria-hidden="true" style="position:absolute;top:44%;right:-8%;width:12px;height:2px;background:rgba(255,255,255,0.22)"></span>
+                <div style="position:absolute;inset:0;border-radius:50%;background:radial-gradient(120% 120% at 30% 20%,#17141f,#050409 72%);border:1px solid rgba(255,255,255,0.16);box-shadow:0 30px 90px rgba(0,0,0,0.6),inset 0 1px 0 rgba(255,255,255,0.14);overflow:hidden;display:flex;align-items:center;justify-content:center;padding:clamp(18px,2.4vw,36px);perspective:900px">
+                  <span aria-hidden="true" style="position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(255,255,255,0.14);z-index:3"></span>
+                  <div data-flip="true" style="position:relative;z-index:2;text-align:center;transform-origin:center center;backface-visibility:hidden;will-change:transform">
+                    <span data-flip-num="true" style="display:block;font-size:11px;letter-spacing:0.3em;text-transform:uppercase;color:rgba(196,181,253,0.9);margin-bottom:12px">Part 01</span>
+                    <span data-flip-title="true" style="display:block;font-size:clamp(19px,2.1vw,30px);line-height:1.1;letter-spacing:-0.025em;font-weight:300;text-wrap:balance">{{ detailFirstLabel }}</span>
+                  </div>
+                </div>
+              </div>
+              <div style="display:flex;align-items:center;gap:14px;width:min(100%,340px);margin:clamp(16px,2.2vw,26px) auto 0">
+                <span data-step-counter="true" style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.5);white-space:nowrap">01 / {{ detailStepCount }}</span>
+                <span style="position:relative;flex:1;height:1px;background:rgba(255,255,255,0.14)">
+                  <span data-step-bar="true" style="position:absolute;left:0;top:0;bottom:0;width:0%;background:#8b5cf6;box-shadow:0 0 10px rgba(139,92,246,0.8);transition:width .45s cubic-bezier(.22,1,.36,1)"></span>
+                </span>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-direction:column;min-height:0;height:100%">
+              <sc-if value="{{ narrow }}" hint-placeholder-val="{{ false }}">
+                <div style="display:flex;align-items:center;gap:14px;padding:0 0 14px">
+                  <span data-step-counter="true" style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.5);white-space:nowrap">01 / {{ detailStepCount }}</span>
+                  <span style="position:relative;flex:1;height:1px;background:rgba(255,255,255,0.14)">
+                    <span data-step-bar="true" style="position:absolute;left:0;top:0;bottom:0;width:0%;background:#8b5cf6;box-shadow:0 0 10px rgba(139,92,246,0.8);transition:width .45s cubic-bezier(.22,1,.36,1)"></span>
+                  </span>
+                </div>
+              </sc-if>
+
+              <div data-list="true" style="position:relative;flex:1;min-height:0;overflow:hidden">
+              <span aria-hidden="true" style="position:absolute;top:0;bottom:0;left:{{ detailSpineX }};width:1px;background:linear-gradient(to bottom,rgba(255,255,255,0.12) 0%,rgba(255,255,255,0.12) 74%,transparent 100%)"></span>
+              <sc-for list="{{ detailSteps }}" as="step" hint-placeholder-count="7">
+                <div data-step-row="true" style="{{ step.rowStyle }}">
+                  <span style="{{ step.partStyle }}">{{ step.part }}</span>
+                  <span data-dot="true" style="{{ step.dotStyle }}">
+                    <span data-dot-inner="true" style="display:block;width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,0.35);transition:background .4s ease,transform .4s ease"></span>
+                  </span>
+                  <div style="{{ step.bodyStyle }}">
+                    <h2 style="font-size:clamp(20px,2.1vw,29px);line-height:1.15;letter-spacing:-0.022em;font-weight:400;margin-bottom:10px">{{ step.label }}</h2>
+                    <p style="max-width:520px;font-size:14px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.78);text-wrap:pretty">{{ step.body }}</p>
+                  </div>
+                </div>
+              </sc-for>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{ detailIsPricing }}" hint-placeholder-val="{{ false }}">
+    <section style="padding:clamp(30px,4vw,56px) clamp(20px,5vw,72px) clamp(40px,5vw,64px);border-top:1px solid rgba(255,255,255,0.08)">
+      <div style="display:grid;gap:clamp(22px,2.6vw,36px);max-width:1240px;margin:0 auto">
+        <sc-for list="{{ detailBlocks }}" as="block" hint-placeholder-count="3">
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(12px,2.6vw,48px);padding-bottom:clamp(22px,2.6vw,34px);border-bottom:1px solid rgba(255,255,255,0.07)">
+            <h2 style="font-size:clamp(18px,1.9vw,25px);line-height:1.2;letter-spacing:-0.02em;font-weight:400">{{ block.h }}</h2>
+            <p style="max-width:620px;font-size:14px;line-height:1.85;font-weight:300;color:rgba(255,255,255,0.65);text-wrap:pretty">{{ block.p }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <section style="padding:0 clamp(20px,5vw,72px) clamp(60px,8vw,110px)">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(28px,3.6vw,56px);max-width:1240px;margin:0 auto">
+        <div>
+          <h2 style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.45);margin-bottom:20px">What is included</h2>
+          <ul style="display:grid;gap:13px">
+            <sc-for list="{{ detailIncludes }}" as="item" hint-placeholder-count="6">
+              <li style="display:flex;align-items:flex-start;gap:13px;font-size:14px;line-height:1.65;font-weight:300;color:rgba(255,255,255,0.76)">
+                <span style="flex-shrink:0;margin-top:8px;display:block;width:5px;height:5px;border-radius:50%;background:#8b5cf6"></span>{{ item }}
+              </li>
+            </sc-for>
+          </ul>
+        </div>
+        <div>
+          <h2 style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.45);margin-bottom:20px">Questions we get asked</h2>
+          <div style="display:grid;gap:22px">
+            <sc-for list="{{ detailFaq }}" as="qa" hint-placeholder-count="2">
+              <div style="display:grid;gap:9px">
+                <h3 style="font-size:15px;line-height:1.35;font-weight:400;letter-spacing:-0.01em">{{ qa.q }}</h3>
+                <p style="font-size:13px;line-height:1.8;font-weight:300;color:rgba(255,255,255,0.6);text-wrap:pretty">{{ qa.a }}</p>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+    </section>
+  </sc-if>
+
+<sc-if value="{{ detailIsPricing }}" hint-placeholder-val="{{ false }}">
+  <section style="padding:clamp(40px,5vw,64px) clamp(20px,5vw,72px) clamp(70px,9vw,120px);border-top:1px solid rgba(255,255,255,0.08)">
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;max-width:1240px;margin:0 auto">
+      <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 38px;border-radius:999px;background:rgba(255,255,255,0.1);backdrop-filter:blur(6px) saturate(1.6);-webkit-backdrop-filter:blur(6px) saturate(1.6);box-shadow:0 0 8px rgba(0,0,0,0.03),0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:12px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.16);color:#ffffff">Book a free call</a>
+      <p style="max-width:360px;font-size:12px;line-height:1.7;font-weight:300;color:rgba(255,255,255,0.5);text-wrap:pretty">Backed by our guarantee: we work for free if you don't see results.</p>
+    </div>
+  </section>
+</sc-if>
+</main>
+</sc-if>
+
+<sc-if value="{{ showFooter }}" hint-placeholder-val="{{ true }}">
+<footer style="position:relative;z-index:2;padding:clamp(56px,7vw,96px) clamp(20px,5vw,72px) 34px;border-top:1px solid rgba(255,255,255,0.09);background:linear-gradient(to bottom,rgba(0,0,0,0.55),#000000 60%)">
+  <div style="max-width:1240px;margin:0 auto">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(32px,4vw,64px)">
+      <div style="max-width:320px">
+        <div style="display:flex;align-items:center;gap:11px">
+          <span style="display:block;width:22px;height:22px;border-radius:50%;border:6px solid #ffffff;box-shadow:0 0 20px rgba(139,92,246,0.6)"></span>
+          <span style="font-size:13px;letter-spacing:0.3em;font-weight:500;text-transform:uppercase">Whitevoid</span>
+        </div>
+        <p style="margin-top:18px;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:22px;line-height:1.3;color:rgba(255,255,255,0.82)">We build the site. We win the search.</p>
+      </div>
+
+      <div style="display:grid;gap:12px;align-content:start">
+        <span style="font-size:10px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(255,255,255,0.38)">Navigate</span>
+        <a href="#top" onClick="{{ nav.home }}" style="font-size:13px;font-weight:300;color:rgba(255,255,255,0.72)">Home</a>
+        <a href="#services" onClick="{{ nav.services }}" style="font-size:13px;font-weight:300;color:rgba(255,255,255,0.72)">Services</a>
+        <a href="#testimonials" onClick="{{ nav.testimonials }}" style="font-size:13px;font-weight:300;color:rgba(255,255,255,0.72)">Testimonials</a>
+        <a href="#pricing" onClick="{{ nav.pricing }}" style="font-size:13px;font-weight:300;color:rgba(255,255,255,0.72)">Pricing</a>
+      </div>
+
+      <div style="display:grid;gap:12px;align-content:start">
+        <span style="font-size:10px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(255,255,255,0.38)">Services</span>
+        <a href="#webdesign" onClick="{{ nav.webdesign }}" style="font-size:13px;font-weight:300;color:rgba(255,255,255,0.72)">Web Design in Dubai</a>
+        <a href="#localseo" onClick="{{ nav.localseo }}" style="font-size:13px;font-weight:300;color:rgba(255,255,255,0.72)">Local SEO in Dubai</a>
+      </div>
+
+      <div style="display:grid;gap:12px;align-content:start">
+        <span style="font-size:10px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(255,255,255,0.38)">Contact</span>
+        <a href="tel:+917305876343" style="font-size:13px;font-weight:300;color:rgba(255,255,255,0.72)">+91 7305876343</a>
+        <a href="mailto:whitevoidagency@gmail.com" style="font-size:13px;font-weight:300;color:rgba(255,255,255,0.72);word-break:break-word">whitevoidagency@gmail.com</a>
+        <a href="https://appt.link/meet-with-whitevoid-ATnhtqGO/web-conference" target="_blank" rel="noopener" style="position:relative;margin-top:6px;display:inline-flex;align-items:center;justify-content:center;justify-self:start;height:44px;padding:0 24px;border-radius:999px;background:rgba(255,255,255,0.05);backdrop-filter:blur(6px) saturate(1.4);-webkit-backdrop-filter:blur(6px) saturate(1.4);box-shadow:0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.8),inset 1px 1px 1px -0.5px rgba(255,255,255,0.5),inset -1px -1px 1px -0.5px rgba(255,255,255,0.5),inset 0 0 6px 6px rgba(255,255,255,0.1),0 0 12px rgba(0,0,0,0.15);color:#ffffff;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;transition:transform .3s ease,background .3s ease" style-hover="transform:scale(1.05);background:rgba(255,255,255,0.11);color:#ffffff">Book a free call</a>
+      </div>
+
+      <div style="display:grid;gap:12px;align-content:start">
+        <span style="font-size:10px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(255,255,255,0.38)">Legal</span>
+        <a href="#privacy" onClick="{{ nav.privacy }}" style="font-size:13px;font-weight:300;color:rgba(255,255,255,0.72)">Privacy Policy</a>
+        <a href="#accessibility" onClick="{{ nav.accessibility }}" style="font-size:13px;font-weight:300;color:rgba(255,255,255,0.72)">Accessibility Statement</a>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:clamp(40px,5vw,72px);padding-top:24px;border-top:1px solid rgba(255,255,255,0.09)">
+      <span style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.34)">© 2025 Whitevoid</span>
+      <span style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.34)">Web Development · Local SEO · Dubai</span>
+    </div>
+  </div>
+</footer>
+</sc-if>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;palette&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:[&quot;#000000&quot;,&quot;#8b5cf6&quot;,&quot;#ffffff&quot;,&quot;#1e1b4b&quot;,&quot;#4c1d95&quot;],&quot;options&quot;:[[&quot;#000000&quot;,&quot;#8b5cf6&quot;,&quot;#ffffff&quot;,&quot;#1e1b4b&quot;,&quot;#4c1d95&quot;],[&quot;#000000&quot;,&quot;#22d3ee&quot;,&quot;#ffffff&quot;,&quot;#082f49&quot;,&quot;#0e7490&quot;],[&quot;#000000&quot;,&quot;#f59e0b&quot;,&quot;#ffffff&quot;,&quot;#431407&quot;,&quot;#b45309&quot;],[&quot;#000000&quot;,&quot;#f43f5e&quot;,&quot;#ffffff&quot;,&quot;#1f0a1e&quot;,&quot;#7f1d3a&quot;]],&quot;tsType&quot;:&quot;string[]&quot;,&quot;section&quot;:&quot;Shader&quot;},&quot;motion&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;flowing&quot;,&quot;still&quot;],&quot;default&quot;:&quot;flowing&quot;,&quot;tsType&quot;:&quot;'flowing' | 'still'&quot;,&quot;section&quot;:&quot;Shader&quot;},&quot;defaultServiceTab&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;web&quot;,&quot;seo&quot;,&quot;both&quot;],&quot;default&quot;:&quot;both&quot;,&quot;tsType&quot;:&quot;'web' | 'seo' | 'both'&quot;,&quot;section&quot;:&quot;Services&quot;},&quot;defaultTab&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;web&quot;,&quot;seo&quot;,&quot;both&quot;],&quot;default&quot;:&quot;web&quot;,&quot;tsType&quot;:&quot;'web' | 'seo' | 'both'&quot;,&quot;section&quot;:&quot;Pricing&quot;},&quot;startPage&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;home&quot;,&quot;webdesign&quot;,&quot;localseo&quot;,&quot;privacy&quot;,&quot;accessibility&quot;],&quot;default&quot;:&quot;home&quot;,&quot;tsType&quot;:&quot;'home' | 'webdesign' | 'localseo' | 'privacy' | 'accessibility'&quot;,&quot;section&quot;:&quot;Content&quot;}}">
+class Component extends DCLogic {
+  state = {
+    page: 'home',
+    tab: 'web',
+    menu: false,
+    sent: false,
+    detail: null,
+    narrow: typeof window !== 'undefined' && window.matchMedia
+      ? window.matchMedia('(max-width: 940px)').matches : false
+  };
+
+  componentDidMount() {
+    const start = this.props.startPage;
+    const tab = this.props.defaultTab;
+    const patch = {};
+    if (start && start !== this.state.page) patch.page = start;
+    if (tab && tab !== this.state.tab) patch.tab = tab;
+    if (Object.keys(patch).length) this.setState(patch);
+
+    if (window.matchMedia) {
+      this._mq = window.matchMedia('(max-width: 940px)');
+      this._onMq = (e) => { this.setState({ narrow: e.matches, menu: false }); this._syncTabs(); };
+      this._mq.addEventListener('change', this._onMq);
+    }
+    this._lastTab = patch.tab || this.state.tab;
+    this._onScroll = () => this._veil();
+    this._onResize = () => {
+      this._rangeDirty = true; this._veil(); this._syncTabs();
+      if (this._paintFn) this._paintFn();
+    };
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+    window.addEventListener('resize', this._onResize, { passive: true });
+    this._rangeDirty = true;
+    this._veil();
+    this._settle();
+    this._bindGlow();
+    this._bindHaze();
+    this._bindCards();
+    this._onKey = (e) => {
+      if (e.key === 'Escape' && this.state.detail) { this._closeDetail(); return; }
+      if (!this._stepActive()) return;
+      const k = e.key;
+      if (k === 'ArrowDown' || k === 'PageDown' || k === ' ') { e.preventDefault(); this._stepNudge(1); }
+      else if (k === 'ArrowUp' || k === 'PageUp') { e.preventDefault(); this._stepNudge(-1); }
+      else if (k === 'Home') { e.preventDefault(); this._target = 0; this._stepRun(); }
+      else if (k === 'End') { e.preventDefault(); this._target = this._max || 0; this._stepRun(); }
+    };
+    window.addEventListener('keydown', this._onKey);
+
+    this._onWheel = (e) => {
+      if (!this._stepActive()) return;
+      e.preventDefault();
+      this._stepNudge(e.deltaY * 0.0024);
+    };
+    this._onTouchStart = (e) => { if (this._stepActive() && e.touches[0]) this._ty = e.touches[0].clientY; };
+    this._onTouchMove = (e) => {
+      if (!this._stepActive() || this._ty == null || !e.touches[0]) return;
+      const y = e.touches[0].clientY;
+      this._stepNudge((this._ty - y) * 0.006);
+      this._ty = y;
+      e.preventDefault();
+    };
+    this._onVisible = () => {
+      if (document.visibilityState !== 'visible') return;
+      document.querySelectorAll('[data-plan],[data-svc]').forEach((el) => {
+        if (getComputedStyle(el).opacity === '0') {
+          el.style.transition = 'none';
+          el.style.opacity = '1';
+          el.style.filter = 'blur(0px)';
+          el.style.transform = 'translateY(0)';
+        }
+      });
+      document.querySelectorAll('[data-price]').forEach((el) => {
+        const t = parseFloat(el.getAttribute('data-price')) || 0;
+        if (el.textContent.replace(/[^0-9]/g, '') !== String(t)) {
+          el.textContent = Math.round(t).toLocaleString('en-US');
+        }
+      });
+    };
+    document.addEventListener('visibilitychange', this._onVisible);
+    window.addEventListener('wheel', this._onWheel, { passive: false });
+    window.addEventListener('touchstart', this._onTouchStart, { passive: true });
+    window.addEventListener('touchmove', this._onTouchMove, { passive: false });
+  }
+
+  componentDidUpdate(prevProps, prevState) {
+    if (prevProps.startPage !== this.props.startPage && this.props.startPage) {
+      this.setState({ page: this.props.startPage });
+    }
+    if (prevProps.defaultTab !== this.props.defaultTab && this.props.defaultTab) {
+      this.setState({ tab: this.props.defaultTab });
+    }
+    if (this._lastTab !== this.state.tab) {
+      this._lastTab = this.state.tab;
+      this._syncTabs();
+      this._revealPlans(true);
+      this._bindGlow();
+    } else {
+      this._settle();
+    }
+    this._rangeDirty = true;
+    this._veil();
+    this._bindGlow();
+    this._bindCards();
+
+    const dk = this.state.detail ? this.state.detail.key : null;
+    if (dk !== this._detailKey) {
+      this._detailKey = dk;
+      this._unbindDetail();
+      if (dk) setTimeout(() => this._bindDetail(), 70);
+    }
+  }
+
+  componentWillUnmount() {
+    if (this._mq && this._onMq) this._mq.removeEventListener('change', this._onMq);
+    window.removeEventListener('scroll', this._onScroll);
+    window.removeEventListener('resize', this._onResize);
+    if (this._onPointer) window.removeEventListener('mousemove', this._onPointer);
+    if (this._onTouch) window.removeEventListener('touchmove', this._onTouch);
+    if (this._onLeave) window.removeEventListener('pointerleave', this._onLeave);
+    if (this._hazeRaf) cancelAnimationFrame(this._hazeRaf);
+    if (this._onVisible) document.removeEventListener('visibilitychange', this._onVisible);
+    clearTimeout(this._countGuard);
+    if (this._onKey) window.removeEventListener('keydown', this._onKey);
+    if (this._onWheel) window.removeEventListener('wheel', this._onWheel);
+    if (this._onTouchStart) window.removeEventListener('touchstart', this._onTouchStart);
+    if (this._onTouchMove) window.removeEventListener('touchmove', this._onTouchMove);
+    this._unbindDetail();
+    if (this._io) this._io.disconnect();
+    if (this._timer) clearTimeout(this._timer);
+  }
+
+  _slug(t) {
+    return String(t || '').toLowerCase().replace(/&/g, ' ')
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  }
+
+  /* Attach an expand affordance to every services / pricing card.
+     The detail key is derived from the card's own heading, so cards need no markup changes. */
+  _bindCards() {
+    const data = window.WV_DETAILS;
+    if (!data) { setTimeout(() => this._bindCards(), 120); return; }
+
+    const wire = (card, kind, store) => {
+      if (card.__wvCard) return;
+      const h3 = card.querySelector('h3');
+      if (!h3) return;
+      const key = this._slug(h3.textContent);
+      if (!store[key]) return;
+      card.__wvCard = true;
+      card.style.cursor = 'pointer';
+      card.setAttribute('role', 'button');
+      card.setAttribute('tabindex', '0');
+      card.setAttribute('aria-label', 'Open details for ' + h3.textContent.trim());
+
+      const btn = document.createElement('span');
+      btn.setAttribute('aria-hidden', 'true');
+      btn.style.cssText = 'position:absolute;top:clamp(18px,2vw,26px);right:clamp(18px,2vw,26px);z-index:4;' +
+        'display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;' +
+        'background:rgba(255,255,255,0.07);color:rgba(255,255,255,0.85);' +
+        'backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);' +
+        'box-shadow:inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),' +
+        'inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),' +
+        'inset 0 0 6px 6px rgba(255,255,255,0.12);transition:transform .4s cubic-bezier(.22,1,.36,1),background .3s ease';
+      if (kind === 'pricing') {
+        card.querySelectorAll('span').forEach((s) => {
+          if (/most chosen|best value/i.test(s.textContent || '')) s.style.marginRight = '44px';
+        });
+      }
+      btn.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+        'stroke-width="1.7" stroke-linecap="round"><path d="M5 12h14M12 5v14"></path></svg>';
+      card.appendChild(btn);
+
+      card.addEventListener('mouseenter', () => {
+        btn.style.transform = 'rotate(90deg) scale(1.1)';
+        btn.style.background = 'rgba(255,255,255,0.16)';
+      });
+      card.addEventListener('mouseleave', () => {
+        btn.style.transform = 'none';
+        btn.style.background = 'rgba(255,255,255,0.07)';
+      });
+
+      const open = (e) => {
+        if (e.target.closest('a,button')) return;   // let real CTAs win
+        e.preventDefault();
+        this._openDetail(kind, key, h3.textContent.trim());
+      };
+      card.addEventListener('click', open);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(e); }
+      });
+    };
+
+    document.querySelectorAll('[data-svc]').forEach((c) => wire(c, 'services', data.services));
+    document.querySelectorAll('[data-glowhost]:not([data-svc]):not([data-plan])').forEach((c) => {
+      if (c.querySelector('blockquote')) return;    // testimonials have no detail
+      wire(c, 'services', data.services);
+    });
+    document.querySelectorAll('[data-plan]').forEach((c) => wire(c, 'pricing', data.pricing));
+  }
+
+  _openDetail(kind, key, title) {
+    this._returnY = window.pageYOffset;
+    this._returnHash = kind === 'pricing' ? 'pricing' : 'services';
+    this.setState({ page: 'detail', detail: { kind, key, title }, menu: false }, () => {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    });
+  }
+
+  _closeDetail = () => {
+    const y = this._returnY || 0;
+    this.setState({ page: 'home', detail: null }, () => {
+      window.scrollTo({ top: y, behavior: 'auto' });
+    });
+  };
+
+  /* The frame never scrolls. Wheel / touch / keys advance an internal progress
+     value (listeners live for the component's whole life, see componentDidMount);
+     only the step list translates, fading as rows pass the top line. */
+  _bindDetail() {
+    const list = document.querySelector('[data-list]');
+    const rows = Array.from(document.querySelectorAll('[data-step-row]'));
+    const d = this.state.detail && window.WV_DETAILS
+      ? window.WV_DETAILS[this.state.detail.kind][this.state.detail.key] : null;
+    const steps = d && d.steps ? d.steps : [];
+    if (!list || !rows.length || !steps.length) {
+      if ((this._detailTries = (this._detailTries || 0) + 1) < 20) setTimeout(() => this._bindDetail(), 90);
+      return;
+    }
+    this._detailTries = 0;
+    this._max = steps.length - 1;
+    this._active = -1;
+    this._target = 0;
+    this._shown = 0; // kept for API symmetry
+    document.body.style.overflow = 'hidden';
+    window.scrollTo(0, 0);
+
+    const bar = document.querySelector('[data-step-bar]');
+    const flip = document.querySelector('[data-flip]');
+    const numEl = document.querySelector('[data-flip-num]');
+    const titleEl = document.querySelector('[data-flip-title]');
+
+    this._paintFn = () => {
+      const H = list.clientHeight || 1;
+      const base = Math.max(28, H * 0.07);
+      const gap = Math.max(150, H * 0.28);
+      const p = this._target;
+
+      rows.forEach((el, i) => {
+        const y = base + (i - p) * gap;
+        el.style.transform = 'translate3d(0,' + y.toFixed(1) + 'px,0)';
+        const fade = y >= base ? 1 : Math.max(0, (y + gap * 0.55) / (base + gap * 0.55));
+        const near = Math.abs(i - p) < 0.5;
+        el.style.opacity = (fade * (near ? 1 : 0.72)).toFixed(3);
+        const inner = el.querySelector('[data-dot-inner]');
+        const dot = el.querySelector('[data-dot]');
+        if (inner) {
+          inner.style.background = near ? '#c4b5fd' : 'rgba(255,255,255,0.35)';
+          inner.style.transform = near ? 'scale(1.5)' : 'scale(1)';
+        }
+        if (dot) {
+          dot.style.borderColor = near ? 'rgba(196,181,253,0.85)' : 'rgba(255,255,255,0.14)';
+          dot.style.boxShadow = near ? '0 0 16px rgba(139,92,246,0.6)' : 'none';
+          dot.style.background = near ? 'rgba(139,92,246,0.14)' : 'transparent';
+        }
+      });
+
+      if (bar) bar.style.width = (this._max ? (p / this._max) * 100 : 100).toFixed(1) + '%';
+
+      const idx = Math.max(0, Math.min(this._max, Math.round(p)));
+      if (idx !== this._active) {
+        this._active = idx;
+        const pad = (v) => String(v).padStart(2, '0');
+        document.querySelectorAll('[data-step-counter]').forEach((c) => {
+          c.textContent = pad(idx + 1) + ' / ' + pad(steps.length);
+        });
+        this._flip(flip, numEl, titleEl, 'Part ' + pad(idx + 1), steps[idx].label);
+      }
+    };
+
+    this._paintFn();
+    setTimeout(() => { if (this._paintFn) this._paintFn(); }, 220);
+  }
+
+  _stepRun() {
+    if (this._paintFn) this._paintFn();
+  }
+
+  _stepNudge(delta) {
+    if (!this._paintFn) return;
+    const next = Math.max(0, Math.min(this._max || 0, this._target + delta));
+    if (next === this._target) return;
+    this._target = next;
+    this._paintFn();
+  }
+
+  _stepActive() {
+    return !!(this._paintFn && this.state.detail && this.state.detail.kind === 'services');
+  }
+
+  /* calendar / split-flap: fold the current face away, swap text, unfold the new one */
+  _flip(flip, numEl, titleEl, num, title) {
+    if (!flip || !numEl || !titleEl) return;
+    const swap = () => { numEl.textContent = num; titleEl.textContent = title; };
+    if (this._flipT) clearTimeout(this._flipT);
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || this._active === 0 && !this._flipped) { this._flipped = true; swap(); return; }
+    this._flipped = true;
+    flip.style.transition = 'transform .17s cubic-bezier(.55,0,1,.45), opacity .17s ease';
+    flip.style.transform = 'rotateX(-84deg)';
+    flip.style.opacity = '0.12';
+    this._flipT = setTimeout(() => {
+      swap();
+      flip.style.transition = 'none';
+      flip.style.transform = 'rotateX(84deg)';
+      requestAnimationFrame(() => {
+        flip.style.transition = 'transform .3s cubic-bezier(0,.55,.45,1), opacity .3s ease';
+        flip.style.transform = 'rotateX(0deg)';
+        flip.style.opacity = '1';
+      });
+    }, 170);
+  }
+
+  _unbindDetail() {
+    this._paintFn = null;
+    this._active = -1;
+    this._flipped = false;
+    this._ty = null;
+    this._target = 0; // kept for API symmetry
+    document.body.style.overflow = '';
+    if (this._flipT) clearTimeout(this._flipT);
+  }
+
+
+
+  /* Cursor-tracked purple haze.
+     Ref-based like useMousePositionRef: pointer events only write to a plain object,
+     never to state, so tracking never triggers a React render. A single rAF loop
+     eases toward the target and writes the gradient straight to the node's style. */
+  _bindHaze() {
+    if (this._hazeBound) return;
+    this._hazeBound = true;
+    this._pos = { x: -1, y: -1 };          // live pointer, viewport px
+    this._haze = { x: -1, y: -1 };         // smoothed, what we paint
+    this._hazeOn = false;
+
+    const write = (x, y, on) => {
+      const el = this._hazeEl && this._hazeEl.isConnected
+        ? this._hazeEl
+        : (this._hazeEl = document.querySelector('[data-haze]'));
+      if (!el) return;
+      el.style.opacity = on ? '1' : '0';
+      if (!on) return;
+      const c = Array.isArray(this.props.palette) && this.props.palette[1]
+        ? this.props.palette[1] : '#8b5cf6';
+      const r = Math.round(Math.max(window.innerWidth, window.innerHeight) * 0.5);
+      el.style.background =
+        'radial-gradient(' + r + 'px circle at ' + Math.round(x) + 'px ' + Math.round(y) + 'px,' +
+        this._rgba(c, 0.26) + ' 0%,' + this._rgba(c, 0.1) + ' 34%,transparent 68%)';
+    };
+
+    const move = (x, y) => { this._pos.x = x; this._pos.y = y; this._hazeOn = true; this._loop(); };
+    this._onPointer = (e) => move(e.clientX, e.clientY);
+    this._onTouch = (e) => { const t = e.touches[0]; if (t) move(t.clientX, t.clientY); };
+    this._onLeave = () => { this._hazeOn = false; this._loop(); };
+
+    window.addEventListener('mousemove', this._onPointer, { passive: true });
+    window.addEventListener('touchmove', this._onTouch, { passive: true });
+    window.addEventListener('pointerleave', this._onLeave, { passive: true });
+
+    this._loop = () => {
+      if (this._hazeRaf) return;
+      const still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const tick = () => {
+        this._hazeRaf = null;
+        if (this._haze.x < 0) { this._haze.x = this._pos.x; this._haze.y = this._pos.y; }
+        const k = still ? 1 : 0.12;
+        this._haze.x += (this._pos.x - this._haze.x) * k;
+        this._haze.y += (this._pos.y - this._haze.y) * k;
+        write(this._haze.x, this._haze.y, this._hazeOn);
+        const settled = Math.abs(this._pos.x - this._haze.x) < 0.6 &&
+                        Math.abs(this._pos.y - this._haze.y) < 0.6;
+        if (!settled) this._hazeRaf = requestAnimationFrame(tick);
+      };
+      this._hazeRaf = requestAnimationFrame(tick);
+    };
+  }
+
+  _rgba(hex, a) {
+    let h = String(hex || '').replace('#', '');
+    if (h.length === 3) h = h.split('').map((c) => c + c).join('');
+    const n = parseInt(h, 16) || 0;
+    return 'rgba(' + ((n >> 16) & 255) + ',' + ((n >> 8) & 255) + ',' + (n & 255) + ',' + a + ')';
+  }
+
+  /* orbiting perimeter glow: fades the rotating conic ring in on hover/focus */
+  _bindGlow() {
+    document.querySelectorAll('[data-glowhost]').forEach((host) => {
+      if (host.__wvGlow) return;
+      host.__wvGlow = true;
+      const ring = host.querySelector('[data-glow]');
+      if (!ring) return;
+      const spin = ring.firstElementChild;
+      const on = () => { ring.style.opacity = '1'; if (spin) spin.style.animationPlayState = 'running'; };
+      const off = () => { ring.style.opacity = '0'; if (spin) spin.style.animationPlayState = 'paused'; };
+      host.addEventListener('mouseenter', on);
+      host.addEventListener('mouseleave', off);
+      host.addEventListener('focusin', on);
+      host.addEventListener('focusout', off);
+    });
+
+    /* pill-shaped ring, injected into nav links, every glass button, and the active tab pill */
+    const pillRing = (speed, always) => {
+      const ring = document.createElement('span');
+      ring.setAttribute('aria-hidden', 'true');
+      ring.style.cssText = 'position:absolute;inset:-1px;padding:1px;border-radius:999px;opacity:' +
+        (always ? '1' : '0') + ';transition:opacity .35s ease;pointer-events:none;overflow:hidden;z-index:3;' +
+        'mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;' +
+        '-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor';
+      const spin = document.createElement('span');
+      spin.style.cssText = 'position:absolute;top:50%;left:50%;width:260%;aspect-ratio:1;' +
+        'transform:translate(-50%,-50%);animation:wv-orbit ' + speed + 's linear infinite;' +
+        'animation-play-state:' + (always ? 'running' : 'paused') + ';' +
+        'background:conic-gradient(from 0turn,transparent 0turn,transparent 0.5turn,' +
+        'rgba(139,92,246,0.4) 0.68turn,rgba(196,181,253,0.95) 0.8turn,#ffffff 0.85turn,' +
+        'rgba(196,181,253,0.95) 0.9turn,rgba(139,92,246,0.4) 0.97turn,transparent 1turn)';
+      ring.appendChild(spin);
+      return ring;
+    };
+
+    const attach = (el, speed) => {
+      if (el.__wvGlow) return;
+      el.__wvGlow = true;
+      if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
+      const ring = pillRing(speed, false);
+      el.appendChild(ring);
+      const spin = ring.firstElementChild;
+      const on = () => { ring.style.opacity = '1'; spin.style.animationPlayState = 'running'; };
+      const off = () => { ring.style.opacity = '0'; spin.style.animationPlayState = 'paused'; };
+      el.addEventListener('mouseenter', on);
+      el.addEventListener('mouseleave', off);
+      el.addEventListener('focus', on);
+      el.addEventListener('blur', off);
+    };
+
+    document.querySelectorAll('header nav a').forEach((el) => attach(el, 2.4));
+
+    /* every liquid-glass control carries `saturate(` in its backdrop-filter */
+    document.querySelectorAll('a,button').forEach((el) => {
+      const s = el.getAttribute('style') || '';
+      if (s.indexOf('saturate(') === -1) return;
+      attach(el, 2.8);
+    });
+
+    /* the selected pricing / services pill keeps its glow orbiting */
+    document.querySelectorAll('[data-tab-indicator]').forEach((ind) => {
+      if (ind.__wvGlow) return;
+      ind.__wvGlow = true;
+      ind.appendChild(pillRing(3.2, true));
+    });
+  }
+
+  /* black veil that thickens with scroll depth — gradient fades out down the page */
+  _veil() {
+    if (this._veilQueued) return;
+    this._veilQueued = true;
+    requestAnimationFrame(() => {
+      this._veilQueued = false;
+      if (!this._veilEl || !this._veilEl.isConnected) this._veilEl = document.querySelector('[data-scroll-veil]');
+      const el = this._veilEl;
+      if (!el) return;
+      if (!this._range || this._rangeDirty) {
+        this._range = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+        this._rangeDirty = false;
+      }
+      const p = Math.min(Math.max(window.pageYOffset / this._range, 0), 1);
+      const next = Math.min(0.9, Math.pow(p, 0.8) * 1.02).toFixed(3);
+      if (next !== this._veilVal) { this._veilVal = next; el.style.opacity = next; }
+    });
+  }
+
+  /* wait for the streamed pricing DOM, then arm the reveal observer once */
+  _settle() {
+    if (this._timer) clearTimeout(this._timer);
+    const tick = (tries) => {
+      const wrap = document.querySelector('[data-tab-wrap]');
+      const plans = document.querySelectorAll('[data-plan]');
+      this._bindGlow();
+      if (wrap) this._syncTabs();
+      if (plans.length) { this._armReveal(plans); return; }
+      if (tries > 0) this._timer = setTimeout(() => tick(tries - 1), 120);
+    };
+    tick(24);
+  }
+
+  _armReveal(plans) {
+    if (this._armed) return;
+    this._armed = true;
+    if (!this._canAnimate()) { this._clearHidden(plans); this._revealPlans(true); return; }
+    this._setHidden(plans);
+    if (!window.IntersectionObserver) { this._revealPlans(true); return; }
+    this._io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        this._io.disconnect();
+        this._io = null;
+        this._revealPlans(true);
+      }
+    }, { threshold: 0.12 });
+    const section = document.querySelector('[data-pricing]');
+    if (section) this._io.observe(section); else this._revealPlans(true);
+  }
+
+  _setHidden(els) {
+    els.forEach((el) => {
+      el.style.transition = 'none';
+      el.style.opacity = '0';
+      el.style.filter = 'blur(10px)';
+      el.style.transform = 'translateY(-20px)';
+    });
+    if (els.length) void els[0].offsetHeight;   // flush, so the next write animates
+  }
+
+  _canAnimate() {
+    if (typeof document !== 'undefined' && document.visibilityState === 'hidden') return false;
+    return !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+
+  _clearHidden(els) {
+    els.forEach((el) => {
+      el.style.transition = '';
+      el.style.transitionDelay = '';
+      el.style.opacity = '';
+      el.style.filter = '';
+      el.style.transform = '';
+    });
+  }
+
+  _showEls(els, stagger) {
+    els.forEach((el, i) => {
+      el.style.transition = 'opacity .55s ease, filter .55s ease, transform .55s cubic-bezier(.22,1,.36,1)';
+      el.style.transitionDelay = (i * stagger) + 's';
+      el.style.opacity = '1';
+      el.style.filter = 'blur(0px)';
+      el.style.transform = 'translateY(0)';
+    });
+  }
+
+  /* staggered blur-up reveal + price count, matching the reference motion */
+  _revealPlans(count) {
+    const plans = Array.from(document.querySelectorAll('[data-plan]'));
+    if (!plans.length) return;
+    if (this._canAnimate()) {
+      this._setHidden(plans);
+      this._showEls(plans, 0.13);
+    } else {
+      this._clearHidden(plans);
+    }
+    if (count) this._countPrices();
+  }
+
+  _revealSvc() {
+    const cards = Array.from(document.querySelectorAll('[data-svc]'));
+    if (!cards.length) { setTimeout(() => this._revealSvc(), 90); return; }
+    this._bindGlow();
+    if (this._canAnimate()) {
+      this._setHidden(cards);
+      this._showEls(cards, 0.07);
+    } else {
+      this._clearHidden(cards);
+    }
+  }
+
+  /* Counts between the previous tab's values and this one. Uses rAF when the
+     document is actually painting, and snaps to the target when it is not
+     (hidden tab / throttled runtime) so prices are never left showing 0. */
+  _countPrices() {
+    const spans = Array.from(document.querySelectorAll('[data-price]'));
+    if (!spans.length) return;
+    const prev = this._prev || [];
+    const targets = spans.map((el) => parseFloat(el.getAttribute('data-price')) || 0);
+    const fmt = (v) => Math.round(v).toLocaleString('en-US');
+    this._prev = targets;
+
+    const snap = () => spans.forEach((el, i) => {
+      if (el.__raf) { cancelAnimationFrame(el.__raf); el.__raf = null; }
+      el.textContent = fmt(targets[i]);
+    });
+
+    if (document.visibilityState === 'hidden' ||
+        (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+      snap();
+      return;
+    }
+
+    let painted = false;
+    spans.forEach((el, i) => {
+      const target = targets[i];
+      const from = prev[i] != null ? prev[i] : 0;
+      if (el.__raf) cancelAnimationFrame(el.__raf);
+      const t0 = performance.now(), dur = 900, delay = i * 130;
+      const step = (now) => {
+        painted = true;
+        const p = Math.min(1, Math.max(0, (now - t0 - delay) / dur));
+        const e = 1 - Math.pow(1 - p, 3);
+        el.textContent = fmt(from + (target - from) * e);
+        if (p < 1) el.__raf = requestAnimationFrame(step); else el.__raf = null;
+      };
+      el.textContent = fmt(from);
+      el.__raf = requestAnimationFrame(step);
+    });
+
+    // safety net: if no frame ever ran, show the real numbers
+    clearTimeout(this._countGuard);
+    this._countGuard = setTimeout(() => { if (!painted) snap(); }, 400);
+  }
+
+  _syncTabs() {
+    document.querySelectorAll('[data-tab-wrap]').forEach((wrap) => {
+      const key = this.state.tab;
+      let active = null;
+      wrap.querySelectorAll('[data-tab-btn]').forEach((b) => {
+        const on = b.getAttribute('data-tab-btn') === key;
+        b.style.color = on ? '#ffffff' : 'rgba(255,255,255,0.55)';
+        if (on) active = b;
+      });
+      const ind = wrap.querySelector('[data-tab-indicator]');
+      if (active && ind) {
+        ind.style.width = active.offsetWidth + 'px';
+        ind.style.height = active.offsetHeight + 'px';
+        ind.style.top = active.offsetTop + 'px';
+        ind.style.transform = 'translateX(' + active.offsetLeft + 'px)';
+      }
+    });
+  }
+
+  /* jump to pricing with the matching plan track already selected */
+  _goPricing(tab) {
+    return (e) => {
+      if (e && e.preventDefault) e.preventDefault();
+      const changed = this.state.page !== 'home';
+      this.setState({ page: 'home', tab: tab, menu: false }, () => {
+        if (changed) { this._armed = false; this._settle(); }
+        setTimeout(() => {
+          const el = document.getElementById('pricing');
+          if (el) {
+            const y = el.getBoundingClientRect().top + window.pageYOffset - 70;
+            window.scrollTo({ top: Math.max(y, 0), behavior: 'smooth' });
+          }
+        }, changed ? 90 : 0);
+      });
+    };
+  }
+
+  _go(page, hash) {
+    return (e) => {
+      if (e && e.preventDefault) e.preventDefault();
+      const jump = () => {
+        if (!hash) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+        const el = document.getElementById(hash);
+        if (el) {
+          const y = el.getBoundingClientRect().top + window.pageYOffset - 70;
+          window.scrollTo({ top: Math.max(y, 0), behavior: 'smooth' });
+        }
+      };
+      const changed = this.state.page !== page;
+      this.setState({ page, menu: false }, () => {
+        if (changed) { this._armed = false; this._settle(); }
+        if (changed && !hash) window.scrollTo({ top: 0, behavior: 'auto' });
+        else if (changed) setTimeout(jump, 80);
+        else jump();
+      });
+    };
+  }
+
+  _detailSteps(steps) {
+    const narrow = this.state.narrow;
+    const dotStyle = 'display:flex;align-items:center;justify-content:center;width:34px;height:34px;' +
+      'border-radius:999px;border:1px solid rgba(255,255,255,0.14);background:transparent;' +
+      'transition:border-color .4s ease,box-shadow .4s ease,background .4s ease';
+    return (steps || []).map((st, i) => ({
+      part: 'Part ' + String(i + 1).padStart(2, '0'),
+      label: st.label,
+      body: st.body,
+      rowStyle: (narrow
+        ? 'position:absolute;top:0;left:0;right:0;display:grid;grid-template-columns:34px 1fr;gap:18px;align-items:start;'
+        : 'position:absolute;top:0;left:0;right:0;display:grid;grid-template-columns:96px 34px 1fr;gap:0;align-items:start;') +
+        'opacity:0;will-change:transform,opacity;transition:transform .6s cubic-bezier(.22,1,.36,1),opacity .45s ease',
+      partStyle: narrow
+        ? 'display:none'
+        : 'grid-column:1;padding-right:22px;text-align:right;padding-top:8px;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.5);white-space:nowrap',
+      dotStyle: dotStyle,
+      bodyStyle: narrow ? 'padding-top:3px' : 'grid-column:3;padding-left:26px;padding-top:2px'
+    }));
+  }
+
+  renderVals() {
+    const page = this.state.page;
+    const pal = this.props.palette;
+    const colors = Array.isArray(pal) && pal.length
+      ? pal
+      : (typeof pal === 'string' && pal ? pal.split(',') : ['#000000', '#8b5cf6', '#ffffff', '#1e1b4b', '#4c1d95']);
+    const still = (this.props.motion || 'flowing') === 'still';
+
+    const dt = this.state.detail;
+    const store = window.WV_DETAILS;
+    const d = dt && store && store[dt.kind] ? store[dt.kind][dt.key] : null;
+    const svc = !!(d && dt.kind === 'services');
+    const pri = !!(d && dt.kind === 'pricing');
+    const narrow = this.state.narrow;
+    const steps = svc ? (d.steps || []) : [];
+
+    return {
+      isDetail: !!d,
+      detailIsService: svc,
+      detailIsPricing: pri,
+      detailKicker: d ? d.kicker : '',
+      detailTitle: d ? (dt.title || '') : '',
+      detailLede: d ? (d.summary || d.lede || '') : '',
+      detailPrice: pri ? d.price : '',
+      detailCadence: pri ? d.cadence : '',
+      detailSteps: this._detailSteps(steps),
+      detailStepCount: steps.length,
+      detailFirstLabel: steps.length ? steps[0].label : '',
+      detailCols: narrow ? '1fr' : 'minmax(260px,0.8fr) 1.2fr',
+      detailAsideStyle: narrow
+        ? 'display:none'
+        : 'align-self:center;padding-bottom:clamp(10px,2vh,26px)',
+      detailSpineX: narrow ? '17px' : '113px',
+      showFooter: !svc,
+      detailBlocks: pri ? (d.blocks || []) : [],
+      detailIncludes: pri ? (d.includes || []) : [],
+      detailFaq: pri ? (d.faq || []) : [],
+      closeDetail: this._closeDetail,
+      isHome: page === 'home',
+      isPrivacy: page === 'privacy',
+      isA11y: page === 'accessibility',
+      isWebDesign: page === 'webdesign',
+      isLocalSeo: page === 'localseo',
+      narrow: this.state.narrow,
+      wide: !this.state.narrow,
+      menuOpen: this.state.menu,
+      sent: this.state.sent,
+      notSent: !this.state.sent,
+      webTab: this.state.tab === 'web',
+      seoTab: this.state.tab === 'seo',
+      bothTab: this.state.tab === 'both',
+      shaderColors: colors.join(','),
+      speed: still ? 0 : 0.3,
+      setWeb: () => this.setState({ tab: 'web' }),
+      setSeo: () => this.setState({ tab: 'seo' }),
+      setBoth: () => this.setState({ tab: 'both' }),
+      openMenu: () => this.setState({ menu: true }),
+      closeMenu: () => this.setState({ menu: false }),
+      submit: (e) => { e.preventDefault(); this.setState({ sent: true }); },
+      resetForm: () => this.setState({ sent: false }),
+      nav: {
+        home: this._go('home'),
+        services: this._go('home', 'services'),
+        testimonials: this._go('home', 'testimonials'),
+        pricing: this._go('home', 'pricing'),
+        contact: this._go('home', 'contact'),
+        privacy: this._go('privacy'),
+        accessibility: this._go('accessibility'),
+        webdesign: this._go('webdesign'),
+        localseo: this._go('localseo'),
+        pricingWeb: this._goPricing('web'),
+        pricingSeo: this._goPricing('seo')
+      }
+    };
+  }
+}
+
+</script>
+</body>
+</html>
